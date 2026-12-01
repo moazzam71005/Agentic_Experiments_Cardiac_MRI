@@ -1,0 +1,66 @@
+/* FreqScout tokens, generated from the FreqScout design system tokens.json. */
+:root,
+[data-theme="reading"] {
+  --ground: #101214;
+  --surface: #171a1d;
+  --surface-raised: #1f2327;
+  --line: #2e3338;
+  --line-strong: #6b737b;
+  --ink: #e8eaec;
+  --ink-muted: #a4abb2;
+  --ink-faint: #848c94;
+  --scout: #5ab0e6;
+  --on-scout: #0b1218;
+  --scout-fill: #12293a;
+  --optimal: var(--scout);
+  --optimal-fill: var(--scout-fill);
+  --acceptable: #3cc99a;
+  --acceptable-fill: #11291f;
+  --suboptimal: #eeb33a;
+  --suboptimal-fill: #2e2411;
+  --reject: #ff8552;
+  --reject-fill: #33190f;
+  --image-well: #000000;
+  --image-ink: #d9d9d9;
+  --shadow-none: none;
+  --shadow-pop: 0 8px 24px rgba(0,0,0,0.55);
+}
+[data-theme="report"] {
+  --ground: #f4f5f6;
+  --surface: #ffffff;
+  --surface-raised: #eef0f2;
+  --line: #d9dde1;
+  --line-strong: #868e96;
+  --ink: #15181b;
+  --ink-muted: #4d555d;
+  --ink-faint: #646d76;
+  --scout: #0067a3;
+  --on-scout: #ffffff;
+  --scout-fill: #e3f0f8;
+  --optimal: var(--scout);
+  --optimal-fill: var(--scout-fill);
+  --acceptable: #00785a;
+  --acceptable-fill: #e0f2eb;
+  --suboptimal: #8a5a00;
+  --suboptimal-fill: #f6ecd8;
+  --reject: #a33d08;
+  --reject-fill: #f8e5da;
+  --image-well: #000000;
+  --image-ink: #d9d9d9;
+  --shadow-none: none;
+  --shadow-pop: 0 6px 20px rgba(21,24,27,0.16);
+}
+:root {
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-6: 24px;
+  --space-8: 32px;
+  --space-12: 48px;
+  --radius-0: 0px;
+  --radius-sm: 2px;
+  --radius-md: 4px;
+  --font-sans: "Atkinson Hyperlegible Next", "Segoe UI", system-ui, sans-serif;
+  --font-mono: "Atkinson Hyperlegible Mono", ui-monospace, "SF Mono", Menlo, Consolas, monospace;
+}

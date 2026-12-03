@@ -1,66 +1,60 @@
-/* FreqScout tokens, generated from the FreqScout design system tokens.json. */
+/* CardioTuneAI tokens (design specification v1.0, section 4).
+   Two surfaces: the light administrative shell and the deep-navy MRI workstation.
+   Contrast measured for every text/background pair; adjusted values are noted. */
+
 :root,
-[data-theme="reading"] {
-  --ground: #101214;
-  --surface: #171a1d;
-  --surface-raised: #1f2327;
-  --line: #2e3338;
-  --line-strong: #6b737b;
-  --ink: #e8eaec;
-  --ink-muted: #a4abb2;
-  --ink-faint: #848c94;
-  --scout: #5ab0e6;
-  --on-scout: #0b1218;
-  --scout-fill: #12293a;
-  --optimal: var(--scout);
-  --optimal-fill: var(--scout-fill);
-  --acceptable: #3cc99a;
-  --acceptable-fill: #11291f;
-  --suboptimal: #eeb33a;
-  --suboptimal-fill: #2e2411;
-  --reject: #ff8552;
-  --reject-fill: #33190f;
-  --image-well: #000000;
-  --image-ink: #d9d9d9;
-  --shadow-none: none;
-  --shadow-pop: 0 8px 24px rgba(0,0,0,0.55);
+[data-shell="light"] {
+  --bg: #F5F7FA;
+  --surface: #FFFFFF;
+  --raised: #EDF1F5;
+  --text: #182638;
+  --muted: #526276;
+  --border: #D8E0E9;          /* decorative 1px dividers */
+  --control: #7D8DA0;         /* added: control borders, 3.3:1 on surface (non-text 3:1) */
+  --action: #205EAB;
+  --on-action: #FFFFFF;
+  --selected: #077570;        /* adjusted from #087F79: 4.9:1 on raised (was 4.3:1) */
+  --warning: #8A5A00;         /* adjusted from #9A6500: 5.2:1 on raised (was 4.3:1) */
+  --error: #B83D3D;
+  --warning-bg: #FBF3E2;
+  --error-bg: #FBEAEA;
+  --selected-bg: #E2F2F0;
+  --action-bg: #E6EEF8;
+  --shadow: 0 8px 28px rgba(24, 38, 56, 0.16);
+  color-scheme: light;
 }
-[data-theme="report"] {
-  --ground: #f4f5f6;
-  --surface: #ffffff;
-  --surface-raised: #eef0f2;
-  --line: #d9dde1;
-  --line-strong: #868e96;
-  --ink: #15181b;
-  --ink-muted: #4d555d;
-  --ink-faint: #646d76;
-  --scout: #0067a3;
-  --on-scout: #ffffff;
-  --scout-fill: #e3f0f8;
-  --optimal: var(--scout);
-  --optimal-fill: var(--scout-fill);
-  --acceptable: #00785a;
-  --acceptable-fill: #e0f2eb;
-  --suboptimal: #8a5a00;
-  --suboptimal-fill: #f6ecd8;
-  --reject: #a33d08;
-  --reject-fill: #f8e5da;
-  --image-well: #000000;
-  --image-ink: #d9d9d9;
-  --shadow-none: none;
-  --shadow-pop: 0 6px 20px rgba(21,24,27,0.16);
+
+/* Optional dark shell (Settings). The workstation is dark regardless. */
+[data-shell="dark"],
+.ws {
+  --bg: #0B111B;
+  --surface: #111C2B;
+  --raised: #17263A;
+  --text: #EEF3FA;
+  --muted: #A7B7CA;
+  --border: #29384C;
+  --control: #5C6F86;         /* added: 3.2:1 on surface */
+  --action: #5B9AE7;
+  --on-action: #0B111B;
+  --selected: #48C7B7;
+  --warning: #E5B557;
+  --error: #EE7676;
+  --warning-bg: #2A2414;
+  --error-bg: #2C1719;
+  --selected-bg: #102D2E;
+  --action-bg: #122641;
+  --shadow: 0 10px 30px rgba(0, 0, 0, 0.5);
+  color-scheme: dark;
 }
+
 :root {
-  --space-1: 4px;
-  --space-2: 8px;
-  --space-3: 12px;
-  --space-4: 16px;
-  --space-6: 24px;
-  --space-8: 32px;
-  --space-12: 48px;
-  --radius-0: 0px;
-  --radius-sm: 2px;
-  --radius-md: 4px;
-  --font-sans: "Atkinson Hyperlegible Next", "Segoe UI", system-ui, sans-serif;
-  --font-mono: "Atkinson Hyperlegible Mono", ui-monospace, "SF Mono", Menlo, Consolas, monospace;
+  --image: #000000;           /* behind every MR image */
+  --font: "IBM Plex Sans", "Segoe UI", system-ui, sans-serif;
+  --mono: "IBM Plex Mono", ui-monospace, "SF Mono", Menlo, Consolas, monospace;
+  --t12: 12px; --t13: 13px; --t14: 14px; --t16: 16px; --t20: 20px; --t28: 28px;
+  --s1: 4px; --s2: 8px; --s3: 12px; --s4: 16px; --s6: 24px; --s8: 32px;
+  --r-control: 4px; --r-button: 6px; --r-panel: 8px; --r-modal: 10px;
+  --rail: 232px; --rail-collapsed: 64px; --topbar: 56px;
+  --ease: 140ms ease-out;
 }
+[data-motion="reduce"] { --ease: 0ms linear; }

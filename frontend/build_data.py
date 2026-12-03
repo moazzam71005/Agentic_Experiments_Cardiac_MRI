@@ -64,7 +64,7 @@ def parse_narrative(text):
 
 def load_gt():
     gt = {}
-    with open(GT_CSV) as f:
+    with open(GT_CSV, encoding="utf-8") as f:
         for row in csv.DictReader(f):
             gt[row["patient_id"]] = {"slice": int(row["gt_image_no"]) - 1, "hz": float(row["gt_offset_hz"])}
     return gt
@@ -102,10 +102,10 @@ def build_cases(gt):
     cases = []
     for d in sorted(p for p in EXP11.iterdir() if p.is_dir()):
         pid = d.name
-        a = json.loads((d / "stage_a.json").read_text())
-        cons = json.loads((d / "consistency.json").read_text())
-        narrative = (d / "narrative.txt").read_text() if (d / "narrative.txt").exists() else ""
-        repairs = json.loads((d / "repair_issues.json").read_text()) if (d / "repair_issues.json").exists() else []
+        a = json.loads((d / "stage_a.json").read_text(encoding="utf-8"))
+        cons = json.loads((d / "consistency.json").read_text(encoding="utf-8"))
+        narrative = (d / "narrative.txt").read_text(encoding="utf-8") if (d / "narrative.txt").exists() else ""
+        repairs = json.loads((d / "repair_issues.json").read_text(encoding="utf-8")) if (d / "repair_issues.json").exists() else []
 
         slices = []
         for s in sorted(a["per_slice"], key=lambda s: s["slice_idx"]):
@@ -184,14 +184,14 @@ def build_results(cases):
         {"id": "Exp 11", "name": "Agentic clinical reasoner", "detail": "Exp 10 selector + evidence reconciliation", "top1": "42.3%", "clinical": "76.9%", "mae": "22.1 Hz"},
     ]
     if EXP17_CSV.exists():
-        with open(EXP17_CSV) as f:
+        with open(EXP17_CSV, encoding="utf-8") as f:
             rr = list(csv.DictReader(f))
         errs = [abs(float(x["error_hz"])) for x in rr]
         s = summarise(errs, None)
         rows.append({"id": "Exp 17", "name": "DINOv2 ViT + BiLSTM ranker", "detail": f"LOOCV, n = {s['n']}", "top1": f"{s['top1']}%", "clinical": f"{s['within']}%", "mae": f"{s['mae']} Hz"})
     p18 = EXP18_DIR / "per_patient_evaluation.csv"
     if p18.exists():
-        with open(p18) as f:
+        with open(p18, encoding="utf-8") as f:
             rr = list(csv.DictReader(f))
         errs = [abs(float(x["err_hz"])) for x in rr]
         s = summarise(errs, None)

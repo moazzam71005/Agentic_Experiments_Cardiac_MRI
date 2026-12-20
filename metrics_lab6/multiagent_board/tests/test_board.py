@@ -156,3 +156,19 @@ def test_reserve_is_respected(tmp_path):
 
 def test_parse_survives_broken_json():
     assert parse("") == parse("{oops}") == {} and parse('x {"image": 3} y') == {"image": 3}
+
+
+def test_a_used_up_quota_does_not_hide_cases_that_need_no_request(tmp_path, monkeypatch):
+    import run
+    for d in ("data", "runs"):
+        (tmp_path / d).mkdir()
+    raw = {k: {"images": c.images, "myocardium_px": 500, "band_spacing_hz": 350, "stage_a": c.stage_a, "product": c.product}
+           for k, c in {"P01": make(), "P02": make(even=8)}.items()}
+    (tmp_path / "data" / "cases.json").write_text(json.dumps(raw))
+    monkeypatch.setattr(run, "HERE", tmp_path)
+    monkeypatch.setattr(sys, "argv", ["run.py"])
+    monkeypatch.delenv("LLM_API_KEY", raising=False)
+    with pytest.raises(SystemExit) as e:
+        run.main()
+    d = json.loads((tmp_path / "runs" / "decisions.json").read_text())
+    assert e.value.code == 3 and d["stopped"] and list(d["board"]) == ["P02"]

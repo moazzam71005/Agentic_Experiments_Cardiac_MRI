@@ -10,7 +10,7 @@ from pathlib import Path
 
 from board.evidence import Case
 from board.llm import Client, QuotaExhausted
-from board.protocol import run_board, run_round0, run_single, screened
+from board.protocol import run_board, run_round0, run_single, screened, vote
 
 HERE = Path(__file__).resolve().parent
 
@@ -37,17 +37,18 @@ def main():
     done = {"single": {}, "round0": {}, "board": {}}
     stopped = None
     steps = [("single", run_single), ("round0", run_round0), ("board", run_board)]
-    try:
-        for name, step in steps:
-            for c in cases if name != "round0" else open_cases:
+    for name, step in steps:
+        for c in cases if name != "round0" else open_cases:
+            try:
                 r = step(c, client)
-                done[name][c.code] = r if name != "round0" else True
-                if not screened(c):
-                    pick = r["image"] if name == "single" else r["m4"] if name == "board" else [p.image for p in r]
-                    print(f"{name:7} {c.code} -> {pick}  (requests left: {client.left})", flush=True)
-    except QuotaExhausted as e:
-        stopped = str(e)
-    out = {"stopped": stopped, "single": done["single"], "board": done["board"]}
+            except QuotaExhausted as e:   # later cases may need no request, or have stored replies
+                stopped = str(e)
+                continue
+            done[name][c.code] = r if name != "round0" else vote(c, [p.image for p in r])
+            if not screened(c):
+                pick = r["image"] if name == "single" else r["m4"] if name == "board" else [p.image for p in r]
+                print(f"{name:7} {c.code} -> {pick}  (requests left: {client.left})", flush=True)
+    out = {"stopped": stopped, **done}
     (HERE / "runs" / "decisions.json").write_text(json.dumps(out, indent=1, ensure_ascii=False), encoding="utf-8", newline="\n")
     print(f"sent {client.sent} requests; {'STOPPED: ' + stopped if stopped else 'all arms complete'}")
     sys.exit(3 if stopped else 0)

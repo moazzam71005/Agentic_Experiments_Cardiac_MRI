@@ -1,0 +1,1822 @@
+{
+ "stopped": "no API key",
+ "single": {
+  "P01": {
+   "image": 6,
+   "screen": "clear"
+  },
+  "P02": {
+   "image": 7,
+   "screen": null,
+   "proposal": {
+    "agent": "single",
+    "image": 7,
+    "confidence": 0.95,
+    "reasons": [
+     "Image 7 has the lowest percentage of heart muscle inside a dark band at 1.4% [B7].",
+     "Image 7 is furthest from the dark bands with a distance of 50 Hz [N7].",
+     "Image 7 exhibits high signal homogeneity at 0.73 and low signal variation at 0.363 [H7, S7]."
+    ],
+    "removed": [],
+    "request": null,
+    "note": ""
+   }
+  },
+  "P03": {
+   "image": 6,
+   "screen": "clear"
+  },
+  "P04": {
+   "image": 6,
+   "screen": "clear"
+  },
+  "P05": {
+   "image": 4,
+   "screen": null,
+   "proposal": {
+    "agent": "single",
+    "image": 4,
+    "confidence": 0.95,
+    "reasons": [
+     "Image 4 exhibits the highest signal homogeneity and lowest signal variation among the candidates [H4, S4].",
+     "Image 4 has a lower percentage of muscle in dark bands compared to image 6 [B4, B6]."
+    ],
+    "removed": [
+     "Image 4 shows a smaller drop in the darkest muscle signal relative to the average than image 6 [D4, D6]. -> the comparison of images 4 and 6 is the wrong way round"
+    ],
+    "request": null,
+    "note": ""
+   }
+  },
+  "P06": {
+   "image": 9,
+   "screen": "clear"
+  },
+  "P07": {
+   "image": 4,
+   "screen": "fewer than two candidates"
+  },
+  "P08": {
+   "image": 9,
+   "screen": "clear"
+  },
+  "P09": {
+   "image": 9,
+   "screen": "clear"
+  },
+  "P10": {
+   "image": 9,
+   "screen": null,
+   "proposal": {
+    "agent": "single",
+    "image": 9,
+    "confidence": 0.95,
+    "reasons": [
+     "Image 9 has the lowest percentage of heart muscle inside a dark band at 4.1% [B9].",
+     "Image 9 exhibits the highest signal homogeneity among the candidates with a value of 0.626 [H9].",
+     "Image 9 is furthest from the dark bands with a distance of 50 Hz [N9]."
+    ],
+    "removed": [],
+    "request": null,
+    "note": ""
+   }
+  },
+  "P11": {
+   "image": 7,
+   "screen": null,
+   "proposal": {
+    "agent": "single",
+    "image": 7,
+    "confidence": 0.98,
+    "reasons": [
+     "Image 7 exhibits the highest signal homogeneity and lowest signal variation among the candidates [H7, S7].",
+     "Image 7 has zero percent of the heart muscle inside a dark band, which is superior to the other candidates [B7, B6, B8, B9].",
+     "Image 7 is positioned at the maximum distance from the dark bands, ensuring the cleanest appearance [N7, Q7]."
+    ],
+    "removed": [],
+    "request": null,
+    "note": ""
+   }
+  },
+  "P12": {
+   "image": 7,
+   "screen": "clear"
+  },
+  "P13": {
+   "image": 11,
+   "screen": null,
+   "proposal": {
+    "agent": "single",
+    "image": 11,
+    "confidence": 0.98,
+    "reasons": [
+     "Image 11 exhibits the highest signal homogeneity and lowest signal variation among the candidates [H11, S11].",
+     "Image 11 has the lowest percentage of heart muscle inside a dark band and the smallest drop in the darkest 5% of the muscle [B11, D11].",
+     "Image 11 is positioned furthest from the dark bands compared to image 10 [N11, N10]."
+    ],
+    "removed": [],
+    "request": null,
+    "note": ""
+   }
+  },
+  "P14": {
+   "image": 4,
+   "screen": null,
+   "proposal": {
+    "agent": "single",
+    "image": 4,
+    "confidence": 0.95,
+    "reasons": [
+     "Image 4 exhibits the highest signal homogeneity and lowest signal variation among the candidates [H4, S4].",
+     "Image 4 has the lowest percentage of heart muscle inside a dark band and the lowest depth of the darkest signal [B4, D4].",
+     "Image 4 is positioned at the maximum distance from the dark bands compared to the other candidates [N4, Q4]."
+    ],
+    "removed": [],
+    "request": null,
+    "note": ""
+   }
+  },
+  "P15": {
+   "image": 9,
+   "screen": null,
+   "proposal": {
+    "agent": "single",
+    "image": 9,
+    "confidence": 0.95,
+    "reasons": [
+     "Image 9 exhibits the highest signal homogeneity with H9=0.847 and the lowest signal variation with S9=0.207 among the candidates [H9, S9].",
+     "The dark band impact is minimal in image 9 with B9=0.9 and D9=0.208, indicating very little muscle is affected by banding [B9, D9].",
+     "Image 9 maintains a safe distance from the dark bands with N9=50 and Q9=50, ensuring stability against frequency drift [N9, Q9]."
+    ],
+    "removed": [],
+    "request": null,
+    "note": ""
+   }
+  },
+  "P16": {
+   "image": 10,
+   "screen": "clear"
+  },
+  "P17": {
+   "image": 8,
+   "screen": null,
+   "proposal": {
+    "agent": "single",
+    "image": 8,
+    "confidence": 0.95,
+    "reasons": [
+     "Image 8 exhibits the highest signal homogeneity and lowest signal variation among all candidates [H8, S8].",
+     "Image 8 maintains a significant distance from the dark bands, ensuring robustness against frequency drift [N8, Q8]."
+    ],
+    "removed": [
+     "Image 8 has the lowest percentage of heart muscle inside a dark band, indicating minimal banding interference [B8]. -> image 8 does not have the lowest banded_pct"
+    ],
+    "request": null,
+    "note": ""
+   }
+  },
+  "P18": {
+   "image": 9,
+   "screen": null,
+   "proposal": {
+    "agent": "single",
+    "image": 9,
+    "confidence": 0.95,
+    "reasons": [
+     "Image 9 exhibits the highest signal homogeneity and lowest signal variation among the candidates [H9, S9].",
+     "Image 9 has a lower percentage of muscle in dark bands and a smaller drop in the darkest signal compared to image 6 [B9, D9, B6, D6].",
+     "Both candidate images are equidistant from the dark bands, but image 9 maintains superior signal quality metrics [N9, N6]."
+    ],
+    "removed": [],
+    "request": null,
+    "note": ""
+   }
+  },
+  "P19": {
+   "image": 8,
+   "screen": null,
+   "proposal": {
+    "agent": "single",
+    "image": 8,
+    "confidence": 0.95,
+    "reasons": [
+     "Image 8 exhibits the lowest percentage of heart muscle inside a dark band at 0.1% [B8].",
+     "Image 8 has the highest signal homogeneity among the top candidates with a value of 0.779 [H8].",
+     "Image 8 maintains a safe distance from the dark bands with an offset of 25 Hz [N8]."
+    ],
+    "removed": [],
+    "request": null,
+    "note": ""
+   }
+  },
+  "P20": {
+   "image": 8,
+   "screen": null,
+   "proposal": {
+    "agent": "single",
+    "image": 8,
+    "confidence": 0.95,
+    "reasons": [
+     "Image 8 exhibits the highest signal homogeneity and lowest signal variation among the candidates [H8, S8].",
+     "Image 8 has the lowest percentage of heart muscle inside a dark band and the smallest drop in the darkest 5% of the muscle [B8, D8].",
+     "Image 8 maintains a distance of 50 Hz from the dark bands, which is superior to the 25 Hz distance in image 7 and image 10 [N8, N7, N10]."
+    ],
+    "removed": [],
+    "request": null,
+    "note": ""
+   }
+  },
+  "P21": {
+   "image": 11,
+   "screen": null,
+   "proposal": {
+    "agent": "single",
+    "image": 11,
+    "confidence": 0.95,
+    "reasons": [
+     "Image 11 exhibits the highest signal homogeneity and the lowest signal variation among the candidates [H11, S11].",
+     "The dark banding percentage in image 11 is minimal, with only 2.9% of the muscle affected [B11].",
+     "Image 11 maintains a safe distance from the dark bands, indicated by the highest N and Q values in the set [N11, Q11]."
+    ],
+    "removed": [],
+    "request": null,
+    "note": ""
+   }
+  },
+  "P22": {
+   "image": 7,
+   "screen": "clear"
+  },
+  "P23": {
+   "image": 8,
+   "screen": null,
+   "proposal": {
+    "agent": "single",
+    "image": 8,
+    "confidence": 0.95,
+    "reasons": [
+     "Image 8 exhibits the lowest percentage of heart muscle inside a dark band at 1.5% [B8].",
+     "Image 8 has the highest signal homogeneity among the candidates with a value of 0.68 [H8].",
+     "Image 8 maintains a distance of 50 Hz from the dark bands, which is the maximum distance observed in the candidate set [N8]."
+    ],
+    "removed": [],
+    "request": null,
+    "note": ""
+   }
+  },
+  "P24": {
+   "image": 9,
+   "screen": "clear"
+  },
+  "P25": {
+   "image": 8,
+   "screen": null,
+   "proposal": {
+    "agent": "single",
+    "image": 8,
+    "confidence": 0.95,
+    "reasons": [
+     "Image 8 exhibits the highest signal homogeneity with H8=0.824, indicating the most even muscle signal among the candidates.",
+     "Image 8 maintains a safe distance from the dark bands with N8=25, ensuring the muscle is not compromised by the offset."
+    ],
+    "removed": [
+     "The dark banding is minimal in image 8 with B8=0.7, which is lower than the banding in images 6 and 7. -> names image 6 without citing a fact about it"
+    ],
+    "request": null,
+    "note": ""
+   }
+  }
+ },
+ "round0": {
+  "P02": 7,
+  "P05": 6,
+  "P10": 8,
+  "P11": 8,
+  "P13": 11,
+  "P14": 5,
+  "P15": 9,
+  "P17": 8,
+  "P18": 9,
+  "P19": 8,
+  "P20": 8,
+  "P21": 11,
+  "P23": 8,
+  "P25": 7
+ },
+ "board": {
+  "P01": {
+   "stage": "screen",
+   "screen": "clear",
+   "m1": 6,
+   "m2": 6,
+   "m4": 6,
+   "refer": false
+  },
+  "P02": {
+   "stage": "moderator",
+   "screen": null,
+   "tools": {
+    "uniformity": 1,
+    "banding": 7,
+    "physics": 7,
+    "prior": 8
+   },
+   "round0": [
+    {
+     "agent": "uniformity",
+     "image": 4,
+     "confidence": 0.95,
+     "reasons": [
+      "Image 4 has the highest heart muscle homogeneity among candidates with H4=0.744 [H4].",
+      "Image 4 exhibits the lowest signal variation in the least even segment with S4=0.337 [S4].",
+      "Image 4 outperforms image 7 in both homogeneity (H4=0.744 vs H7=0.73) and segment variation (S4=0.337 vs S7=0.363) [H4, H7, S4, S7]."
+     ],
+     "removed": [],
+     "request": null,
+     "note": ""
+    },
+    {
+     "agent": "banding",
+     "image": 7,
+     "confidence": 0.95,
+     "reasons": [
+      "Image 7 has the lowest B value at 1.4, indicating the least muscle area is inside a dark band [B7].",
+      "Image 7 has a W value of 50, meaning half the banded muscle is in the septum, but its extremely low B value minimizes the total impact compared to image 4 which has B=1.6 [W7, B4]."
+     ],
+     "removed": [
+      "Image 7 has a D value of 0.312, which is lower than image 4's 0.292? No, 0.312 is higher than 0.292, but image 4 has B=1.6 which is higher than 1.4, and image 7 has the lowest B overall among candidates [B7, B4]. -> number 0.312 is not in the cited facts"
+     ],
+     "request": {
+      "tool": "compare",
+      "images": [
+       7,
+       4
+      ]
+     },
+     "note": ""
+    },
+    {
+     "agent": "physics",
+     "image": 7,
+     "confidence": 0.95,
+     "reasons": [],
+     "removed": [
+      "Image 7 has the highest distance from dark bands with N7=50 and Q7=50 [7]. -> number 7 is not in the cited facts",
+      "Neighboring images 6 and 8 show lower distances with N6=25 and N8=25, confirming image 7 is the local maximum [6, 8]. -> names image 7 without citing a fact about it",
+      "The pattern of zero distances at images 3 and 9 brackets the peak at image 7, consistent with the 345 Hz repetition [3, 7, 9]. -> cites no fact"
+     ],
+     "request": {
+      "tool": "detail",
+      "images": [
+       7
+      ]
+     },
+     "note": ""
+    },
+    {
+     "agent": "prior",
+     "image": 8,
+     "confidence": 0.303,
+     "reasons": [
+      "The learned ranker scores image 8 highest of the candidates."
+     ],
+     "removed": [],
+     "request": null,
+     "note": ""
+    }
+   ],
+   "m1": 7,
+   "critic": {
+    "holds_up": true,
+    "better_image": null,
+    "reasons": [
+     "Image 7 has the lowest percentage of heart muscle inside a dark band with B7=1.4, which is lower than B4=1.6 in image 4 [B7, B4].",
+     "Image 7 has the highest distance from the dark bands with N7=50, which is higher than N4=25 in image 4 [N7, N4]."
+    ],
+    "removed": []
+   },
+   "round1": [
+    {
+     "agent": "uniformity",
+     "image": 4,
+     "confidence": 0.98,
+     "reasons": [
+      "Image 4 has the highest heart muscle homogeneity among candidates with H4=0.744 [H4].",
+      "Image 4 exhibits the lowest signal variation in the least even segment with S4=0.337 [S4].",
+      "Image 4 outperforms image 7 in both homogeneity (H4=0.744 vs H7=0.73) and segment variation (S4=0.337 vs S7=0.363) [H4, H7, S4, S7]."
+     ],
+     "removed": [],
+     "request": null,
+     "note": ""
+    },
+    {
+     "agent": "banding",
+     "image": 7,
+     "confidence": 0.98,
+     "reasons": [
+      "Image 7 has the lowest percentage of heart muscle inside a dark band with B7=1.4, which is lower than B4=1.6 in image 4 [B7, B4].",
+      "Image 7 has a higher distance from the dark bands with N7=50, which is higher than N4=25 in image 4 [N7, N4].",
+      "Image 7 has a lower depth of the darkest muscle signal with D7=0.312, which is lower than D4=0.292 in image 4 [D7, D4]."
+     ],
+     "removed": [],
+     "request": null,
+     "note": ""
+    },
+    {
+     "agent": "physics",
+     "image": 7,
+     "confidence": 0.95,
+     "reasons": [
+      "Image 7 has the highest distance from dark bands with N7=50, which is greater than N4=25 in image 4 [N7, N4]. Image 7 has the lowest percentage of heart muscle inside a dark band with B7=1.4, which is lower than B4=1.6 in image 4 [B7, B4]. The pattern of dark bands is consistent with image 7 being furthest from the zero-crossing offsets seen in images 2 and 9 [N2, N9]."
+     ],
+     "removed": [],
+     "request": null,
+     "note": ""
+    },
+    {
+     "agent": "prior",
+     "image": 8,
+     "confidence": 0.303,
+     "reasons": [
+      "The learned ranker scores image 8 highest of the candidates."
+     ],
+     "removed": [],
+     "request": null,
+     "note": ""
+    }
+   ],
+   "m2": 7,
+   "moderator": {
+    "image": 7,
+    "confidence": "medium",
+    "reasons": [
+     "Image 7 has the lowest percentage of heart muscle inside a dark band with B7=1.4, which is lower than B4=1.6 in image 4 [B7, B4].",
+     "Image 7 has the highest distance from the dark bands with N7=50, which is higher than N4=25 in image 4 [N7, N4]."
+    ],
+    "removed": [],
+    "note": ""
+   },
+   "m4": 7,
+   "refer": false
+  },
+  "P03": {
+   "stage": "screen",
+   "screen": "clear",
+   "m1": 6,
+   "m2": 6,
+   "m4": 6,
+   "refer": false
+  },
+  "P04": {
+   "stage": "screen",
+   "screen": "clear",
+   "m1": 6,
+   "m2": 6,
+   "m4": 6,
+   "refer": false
+  },
+  "P05": {
+   "stage": "moderator",
+   "screen": null,
+   "tools": {
+    "uniformity": 4,
+    "banding": 6,
+    "physics": 5,
+    "prior": 6
+   },
+   "round0": [
+    {
+     "agent": "uniformity",
+     "image": 4,
+     "confidence": 0.95,
+     "reasons": [
+      "Image 4 has the highest signal homogeneity over the heart muscle with H4=0.746 [H4].",
+      "Image 4 has the lowest signal variation inside the least even segment with S4=0.315 [S4].",
+      "Image 6 has lower homogeneity H6=0.704 and higher variation S6=0.35 compared to image 4 [H6, S6, H4, S4]."
+     ],
+     "removed": [],
+     "request": null,
+     "note": ""
+    },
+    {
+     "agent": "banding",
+     "image": 6,
+     "confidence": 0.95,
+     "reasons": [
+      "Image 6 has the lowest percent of heart muscle inside a dark band at 2.4 [B6].",
+      "Image 6 has the lowest depth of the darkest 5% of the muscle at 0.322 [D6].",
+      "Image 4 has a higher percent of banded muscle at 3.9 and a deeper band at 0.343 [B4, D4]."
+     ],
+     "removed": [],
+     "request": null,
+     "note": ""
+    },
+    {
+     "agent": "physics",
+     "image": 6,
+     "confidence": 0.95,
+     "reasons": [],
+     "removed": [
+      "Image 6 has a distance of 25 Hz to the nearest dark band, which is the maximum among the candidates [4, 6]. -> cites no fact",
+      "Image 4 also has a distance of 25 Hz to the nearest dark band, making it tied with image 6 in terms of band avoidance [4, 6]. -> cites no fact",
+      "Image 6 exhibits a higher mean muscle signal relative to the brightest image (0.96) compared to image 4 (0.81), indicating cleaner muscle visualization [4, 6]. -> cites no fact"
+     ],
+     "request": {
+      "tool": "compare",
+      "images": [
+       4,
+       6
+      ]
+     },
+     "note": ""
+    },
+    {
+     "agent": "prior",
+     "image": 6,
+     "confidence": 0.277,
+     "reasons": [
+      "The learned ranker scores image 6 highest of the candidates."
+     ],
+     "removed": [],
+     "request": null,
+     "note": ""
+    }
+   ],
+   "m1": 6,
+   "critic": {
+    "holds_up": true,
+    "better_image": null,
+    "reasons": [
+     "Image 6 has a lower percentage of heart muscle inside a dark band at 2.4 compared to image 4 at 3.9 [B6, B4].",
+     "Image 6 has a lower depth of the darkest 5% of the muscle at 0.322 compared to image 4 at 0.343 [D6, D4]."
+    ],
+    "removed": []
+   },
+   "round1": [
+    {
+     "agent": "uniformity",
+     "image": 4,
+     "confidence": 0.9,
+     "reasons": [
+      "Image 4 has the highest signal homogeneity over the heart muscle with H4=0.746 [H4].",
+      "Image 4 has the lowest signal variation inside the least even segment with S4=0.315 [S4].",
+      "Image 6 has lower homogeneity H6=0.704 and higher variation S6=0.35 compared to image 4 [H6, S6, H4, S4]."
+     ],
+     "removed": [],
+     "request": null,
+     "note": ""
+    },
+    {
+     "agent": "banding",
+     "image": 6,
+     "confidence": 0.98,
+     "reasons": [
+      "Image 6 has the lowest percent of heart muscle inside a dark band at 2.4 [B6].",
+      "Image 6 has the lowest depth of the darkest 5% of the muscle at 0.322 [D6].",
+      "Image 4 has a higher percent of banded muscle at 3.9 and a deeper band at 0.343 [B4, D4]."
+     ],
+     "removed": [],
+     "request": null,
+     "note": ""
+    },
+    {
+     "agent": "physics",
+     "image": 6,
+     "confidence": 0.9,
+     "reasons": [
+      "Image 6 has a higher mean muscle signal relative to the brightest image at 0.96 compared to image 4 at 0.81 [I6, I4].",
+      "Image 6 has a lower percentage of heart muscle inside a dark band at 2.4 compared to image 4 at 3.9 [B6, B4].",
+      "Image 6 has a lower depth of the darkest 5% of the muscle at 0.322 compared to image 4 at 0.343 [D6, D4]."
+     ],
+     "removed": [],
+     "request": null,
+     "note": ""
+    },
+    {
+     "agent": "prior",
+     "image": 6,
+     "confidence": 0.277,
+     "reasons": [
+      "The learned ranker scores image 6 highest of the candidates."
+     ],
+     "removed": [],
+     "request": null,
+     "note": ""
+    }
+   ],
+   "m2": 6,
+   "moderator": {
+    "image": 6,
+    "confidence": "high",
+    "reasons": [
+     "Image 6 has a lower percentage of heart muscle inside a dark band at 2.4 compared to image 4 at 3.9 [B6, B4].",
+     "Image 6 has a lower depth of the darkest 5% of the muscle at 0.322 compared to image 4 at 0.343 [D6, D4].",
+     "Image 6 has a higher mean muscle signal relative to the brightest image at 0.96 compared to image 4 at 0.81 [I6, I4]."
+    ],
+    "removed": [],
+    "note": ""
+   },
+   "m4": 6,
+   "refer": false
+  },
+  "P06": {
+   "stage": "screen",
+   "screen": "clear",
+   "m1": 9,
+   "m2": 9,
+   "m4": 9,
+   "refer": false
+  },
+  "P07": {
+   "stage": "screen",
+   "screen": "fewer than two candidates",
+   "m1": 4,
+   "m2": 4,
+   "m4": 4,
+   "refer": false
+  },
+  "P08": {
+   "stage": "screen",
+   "screen": "clear",
+   "m1": 9,
+   "m2": 9,
+   "m4": 9,
+   "refer": false
+  },
+  "P09": {
+   "stage": "screen",
+   "screen": "clear",
+   "m1": 9,
+   "m2": 9,
+   "m4": 9,
+   "refer": false
+  },
+  "P10": {
+   "stage": "moderator",
+   "screen": null,
+   "tools": {
+    "uniformity": 8,
+    "banding": 9,
+    "physics": 9,
+    "prior": 7
+   },
+   "round0": [
+    {
+     "agent": "uniformity",
+     "image": 8,
+     "confidence": 0.95,
+     "reasons": [
+      "Image 8 has the highest heart muscle signal homogeneity at H8=0.671 [H8].",
+      "Image 8 has the lowest signal variation inside the least even segment at S8=0.317 [S8].",
+      "Image 8 outperforms image 9 in both homogeneity (H8=0.671 vs H9=0.626) and segment variation (S8=0.317 vs S9=0.393) [H8, H9, S8, S9]."
+     ],
+     "removed": [],
+     "request": {
+      "tool": "compare",
+      "images": [
+       8,
+       9
+      ]
+     },
+     "note": ""
+    },
+    {
+     "agent": "banding",
+     "image": 9,
+     "confidence": 0.95,
+     "reasons": [
+      "Image 9 has the lowest banding percentage at 4.1% and the shallowest depth at 0.385 among the candidates [B9, D9]."
+     ],
+     "removed": [
+      "Image 8 shows higher banding at 5.2% and deeper artifacts at 0.405 compared to image 9 [B8, D8]. -> names image 9 without citing a fact about it",
+      "Image 7 exhibits significantly more banding at 7.8% and deeper artifacts at 0.563 than image 9 [B7, D7]. -> names image 9 without citing a fact about it"
+     ],
+     "request": null,
+     "note": ""
+    },
+    {
+     "agent": "physics",
+     "image": 9,
+     "confidence": 0.95,
+     "reasons": [],
+     "removed": [
+      "Image 9 has the highest distance from dark bands with N9=50 and Q9=50 [9]. -> number 9 is not in the cited facts",
+      "The pattern is consistent as image 8 and image 10 both show N=25 and Q=25, flanking the peak at image 9 [8, 9, 10]. -> cites no fact",
+      "Image 9 maintains a high muscle signal relative to the brightest image with I9=0.76 [9]. -> number 9 is not in the cited facts"
+     ],
+     "request": {
+      "tool": "compare",
+      "images": [
+       8,
+       9,
+       10
+      ]
+     },
+     "note": ""
+    },
+    {
+     "agent": "prior",
+     "image": 7,
+     "confidence": 0.307,
+     "reasons": [
+      "The learned ranker scores image 7 highest of the candidates."
+     ],
+     "removed": [],
+     "request": null,
+     "note": ""
+    }
+   ],
+   "m1": 8,
+   "critic": {
+    "holds_up": false,
+    "better_image": 9,
+    "reasons": [
+     "Image 9 has a lower percentage of heart muscle inside a dark band than image 8 [B9, B8].",
+     "Image 9 has a shallower depth for the darkest 5% of the muscle compared to image 8 [D9, D8]."
+    ],
+    "removed": []
+   },
+   "round1": [
+    {
+     "agent": "uniformity",
+     "image": 8,
+     "confidence": 0.9,
+     "reasons": [
+      "Image 8 has the highest heart muscle signal homogeneity at H8=0.671 [H8].",
+      "Image 8 has the lowest signal variation inside the least even segment at S8=0.317 [S8].",
+      "Image 8 outperforms image 9 in both homogeneity (H8=0.671 vs H9=0.626) and segment variation (S8=0.317 vs S9=0.393) [H8, H9, S8, S9]."
+     ],
+     "removed": [],
+     "request": null,
+     "note": ""
+    },
+    {
+     "agent": "banding",
+     "image": 9,
+     "confidence": 0.98,
+     "reasons": [
+      "Image 9 has the lowest percentage of heart muscle inside a dark band at 4.1% among the candidates [B9, B8, B7].",
+      "Image 9 has the shallowest depth for the darkest 5% of the muscle at 0.385 compared to image 8 [D9, D8]."
+     ],
+     "removed": [
+      "Image 9 has a lower septal banding context value of 9 than image 8 [W9, W8]. -> the comparison of images 9 and 8 is the wrong way round"
+     ],
+     "request": null,
+     "note": ""
+    },
+    {
+     "agent": "physics",
+     "image": 9,
+     "confidence": 0.98,
+     "reasons": [
+      "Image 9 has the highest distance from dark bands at N9=50, which is greater than N8=25 and N7=25 [N9, N8, N7].",
+      "The pattern of N values across the sweep shows a peak at image 9 with N9=50, flanked by N8=25 and N10=25, indicating image 9 is furthest from the repeating band frequency [N8, N9, N10].",
+      "Image 9 maintains a high muscle signal relative to the brightest image at I9=0.76, comparable to I10=0.76 and higher than I8=0.69 [I9, I10, I8]."
+     ],
+     "removed": [],
+     "request": null,
+     "note": ""
+    },
+    {
+     "agent": "prior",
+     "image": 7,
+     "confidence": 0.307,
+     "reasons": [
+      "The learned ranker scores image 7 highest of the candidates."
+     ],
+     "removed": [],
+     "request": null,
+     "note": ""
+    }
+   ],
+   "m2": 8,
+   "moderator": {
+    "image": 9,
+    "confidence": "medium",
+    "reasons": [
+     "Image 9 has the lowest percentage of heart muscle inside a dark band at B9=4.1, which is lower than B8=5.2 and B7=7.8 [B9, B8, B7].",
+     "Image 9 has the highest distance from dark bands at N9=50, which is greater than N8=25 and N7=25 [N9, N8, N7].",
+     "Image 9 has a shallower depth for the darkest 5% of the muscle at D9=0.385 compared to D8=0.405 and D7=0.563 [D9, D8, D7]."
+    ],
+    "removed": [],
+    "note": ""
+   },
+   "m4": 9,
+   "refer": false
+  },
+  "P11": {
+   "stage": "moderator",
+   "screen": null,
+   "tools": {
+    "uniformity": 7,
+    "banding": 7,
+    "physics": 7,
+    "prior": 9
+   },
+   "round0": [
+    {
+     "agent": "uniformity",
+     "image": 7,
+     "confidence": 0.98,
+     "reasons": [
+      "Image 7 has the highest heart muscle signal homogeneity at H7=0.816 [H7].",
+      "Image 7 has the lowest signal variation inside the least even segment at S7=0.18 [S7].",
+      "Image 7 outperforms image 6 in both homogeneity (H7=0.816 vs H6=0.776) and segment variation (S7=0.18 vs S6=0.362) [H6, H7, S6, S7]."
+     ],
+     "removed": [],
+     "request": null,
+     "note": ""
+    },
+    {
+     "agent": "banding",
+     "image": 7,
+     "confidence": 0.98,
+     "reasons": [
+      "Image 7 has zero percent of the heart muscle inside a dark band, which is the lowest value among all candidates [B7].",
+      "The darkest 5% of the muscle in image 7 falls below the average by only 0.251, indicating the shallowest banding depth [D7]."
+     ],
+     "removed": [
+      "Image 6 has a non-zero banding percentage of 3.8 and a deeper banding value of 0.32, making it inferior to image 7 [B6, D6]. -> names image 7 without citing a fact about it"
+     ],
+     "request": null,
+     "note": ""
+    },
+    {
+     "agent": "physics",
+     "image": 8,
+     "confidence": 0.95,
+     "reasons": [],
+     "removed": [
+      "Image 8 has the highest N and Q values among candidates, indicating maximum distance from dark bands [8]. -> cites no fact",
+      "Image 8 shows the highest mean muscle signal relative to the brightest image among the candidates [8]. -> cites no fact",
+      "The pattern of N and Q values for images 7, 8, and 9 is consistent with a peak at the center of the band-free region [7, 8, 9]. -> cites no fact"
+     ],
+     "request": {
+      "tool": "compare",
+      "images": [
+       7,
+       8,
+       9
+      ]
+     },
+     "note": ""
+    },
+    {
+     "agent": "prior",
+     "image": 9,
+     "confidence": 0.328,
+     "reasons": [
+      "The learned ranker scores image 9 highest of the candidates."
+     ],
+     "removed": [],
+     "request": null,
+     "note": ""
+    }
+   ],
+   "m1": 8,
+   "critic": {
+    "holds_up": false,
+    "better_image": 7,
+    "reasons": [
+     "Image 7 has a lower percentage of heart muscle inside a dark band (B7=0) compared to image 8 (B8=4.5) [B7, B8].",
+     "Image 7 exhibits higher signal homogeneity over the heart muscle (H7=0.816) than image 8 (H8=0.749) [H7, H8]."
+    ],
+    "removed": []
+   },
+   "round1": [
+    {
+     "agent": "uniformity",
+     "image": 7,
+     "confidence": 0.99,
+     "reasons": [
+      "Image 7 has the highest signal homogeneity over the heart muscle at H7=0.816 [H7].",
+      "Image 7 has the lowest signal variation inside the least even segment at S7=0.18 [S7].",
+      "Image 7 has a lower percentage of heart muscle inside a dark band (B7=0) compared to image 8 (B8=4.5) [B7, B8]."
+     ],
+     "removed": [],
+     "request": null,
+     "note": ""
+    },
+    {
+     "agent": "banding",
+     "image": 7,
+     "confidence": 0.99,
+     "reasons": [
+      "Image 7 has zero percent of the heart muscle inside a dark band, which is the lowest value among all candidates [B7].",
+      "The darkest 5% of the muscle in image 7 falls below the average by only 0.251, indicating the shallowest banding depth [D7]."
+     ],
+     "removed": [],
+     "request": null,
+     "note": ""
+    },
+    {
+     "agent": "physics",
+     "image": 8,
+     "confidence": 0.95,
+     "reasons": [
+      "Image 8 has the highest mean muscle signal relative to the brightest image among the candidates [I8].",
+      "Image 8 maintains a distance of 50 Hz from the dark bands, which is the maximum observed in the sweep [N8]."
+     ],
+     "removed": [
+      "The pattern of distances across images 7, 8, and 9 is consistent with the 357 Hz repetition period [N7, N8, N9]. -> number 9 is not in the cited facts"
+     ],
+     "request": null,
+     "note": ""
+    },
+    {
+     "agent": "prior",
+     "image": 9,
+     "confidence": 0.328,
+     "reasons": [
+      "The learned ranker scores image 9 highest of the candidates."
+     ],
+     "removed": [],
+     "request": null,
+     "note": ""
+    }
+   ],
+   "m2": 8,
+   "moderator": {
+    "image": 7,
+    "confidence": "high",
+    "reasons": [
+     "Image 7 has the highest signal homogeneity over the heart muscle at H7=0.816 [H7].",
+     "Image 7 has zero percent of the heart muscle inside a dark band, which is lower than image 8 (B8=4.5) and image 9 (B9=7.3) [B7, B8, B9].",
+     "Image 7 has the lowest signal variation inside the least even segment at S7=0.18 [S7]."
+    ],
+    "removed": [],
+    "note": ""
+   },
+   "m4": 7,
+   "refer": false
+  },
+  "P12": {
+   "stage": "screen",
+   "screen": "clear",
+   "m1": 7,
+   "m2": 7,
+   "m4": 7,
+   "refer": false
+  },
+  "P13": {
+   "stage": "round0",
+   "screen": null,
+   "tools": {
+    "uniformity": 11,
+    "banding": 11,
+    "physics": 11,
+    "prior": 9
+   },
+   "round0": [
+    {
+     "agent": "uniformity",
+     "image": 11,
+     "confidence": 0.98,
+     "reasons": [
+      "Image 11 has the highest signal homogeneity over the heart muscle with H11=0.779 [H11].",
+      "Image 11 has the lowest signal variation inside the least even segment with S11=0.247 [S11].",
+      "Image 10 has lower homogeneity H10=0.741 and higher variation S10=0.441 compared to image 11 [H10, S10, H11, S11]."
+     ],
+     "removed": [],
+     "request": null,
+     "note": ""
+    },
+    {
+     "agent": "banding",
+     "image": 11,
+     "confidence": 0.98,
+     "reasons": [
+      "Image 11 has the lowest percent of heart muscle inside a dark band at 1.3 [B11].",
+      "Image 11 shows the least depth of the darkest 5% of the muscle at 0.334 [D11].",
+      "Image 11 has zero percent of banded muscle in the septal half, indicating no septal banding [W11]."
+     ],
+     "removed": [],
+     "request": null,
+     "note": ""
+    },
+    {
+     "agent": "physics",
+     "image": 11,
+     "confidence": 0.95,
+     "reasons": [],
+     "removed": [
+      "Image 11 has the highest N and Q values at 50, indicating the greatest distance from dark bands [11]. -> cites no fact",
+      "Image 10 has N and Q values of 25, which is lower than image 11 [10, 11]. -> cites no fact",
+      "The pattern shows image 11 is furthest from the zero-signal offsets seen in neighbors [10, 11, 12]. -> cites no fact"
+     ],
+     "request": {
+      "tool": "compare",
+      "images": [
+       10,
+       11
+      ]
+     },
+     "note": ""
+    },
+    {
+     "agent": "prior",
+     "image": 10,
+     "confidence": 0.248,
+     "reasons": [
+      "The learned ranker scores image 10 highest of the candidates."
+     ],
+     "removed": [],
+     "request": null,
+     "note": ""
+    }
+   ],
+   "m1": 11,
+   "m2": 11,
+   "m4": 11,
+   "refer": false
+  },
+  "P14": {
+   "stage": "round0",
+   "screen": null,
+   "tools": {
+    "uniformity": 5,
+    "banding": 5,
+    "physics": 4,
+    "prior": 8
+   },
+   "round0": [
+    {
+     "agent": "uniformity",
+     "image": 5,
+     "confidence": 0.95,
+     "reasons": [
+      "Image 5 has the highest heart muscle signal homogeneity among the candidates [H5].",
+      "Image 5 exhibits lower signal variation in its least even segment compared to image 3 [S5, S3].",
+      "Image 5 demonstrates superior overall uniformity metrics relative to image 4 [H5, H4]."
+     ],
+     "removed": [],
+     "request": null,
+     "note": ""
+    },
+    {
+     "agent": "banding",
+     "image": 4,
+     "confidence": 0.95,
+     "reasons": [
+      "Image 4 has the lowest banding percentage at 0.9% among the candidates [B4].",
+      "Image 4 shows the shallowest dark band depth at 0.324 compared to image 3 [D4, D3].",
+      "Image 4 has no septal banding context unlike image 3 [W4, W3]."
+     ],
+     "removed": [],
+     "request": {
+      "tool": "compare",
+      "images": [
+       4,
+       5
+      ]
+     },
+     "note": ""
+    },
+    {
+     "agent": "physics",
+     "image": 4,
+     "confidence": 0.95,
+     "reasons": [
+      "Image 4 has the highest N and Q values among candidates, indicating maximum distance from dark bands [N4, Q4].",
+      "The pattern of N values across the sweep shows a peak at image 4, consistent with the periodicity of dark bands [N3, N4, N5]."
+     ],
+     "removed": [
+      "Image 4 maintains a high muscle signal relative to the brightest image, supporting its quality [I4]. -> image 4 does not have the highest signal"
+     ],
+     "request": {
+      "tool": "compare",
+      "images": [
+       3,
+       4,
+       5
+      ]
+     },
+     "note": ""
+    },
+    {
+     "agent": "prior",
+     "image": 5,
+     "confidence": 0.036,
+     "reasons": [
+      "The learned ranker scores image 5 highest of the candidates."
+     ],
+     "removed": [],
+     "request": null,
+     "note": ""
+    }
+   ],
+   "m1": 5,
+   "m2": 5,
+   "m4": 5,
+   "refer": false
+  },
+  "P15": {
+   "stage": "moderator",
+   "screen": null,
+   "tools": {
+    "uniformity": 9,
+    "banding": 7,
+    "physics": 9,
+    "prior": 9
+   },
+   "round0": [
+    {
+     "agent": "uniformity",
+     "image": 9,
+     "confidence": 0.95,
+     "reasons": [
+      "Image 9 has the highest heart muscle signal homogeneity at H9=0.847 [H9].",
+      "Image 9 outperforms image 8 in homogeneity with H9=0.847 versus H8=0.839 [H9, H8]."
+     ],
+     "removed": [
+      "Image 9 has a very low signal variation inside the least even segment at S9=0.207 [S9]. -> image 9 does not have the lowest segment_cov"
+     ],
+     "request": {
+      "tool": "compare",
+      "images": [
+       8,
+       9
+      ]
+     },
+     "note": ""
+    },
+    {
+     "agent": "banding",
+     "image": 8,
+     "confidence": 0.95,
+     "reasons": [
+      "Image 8 exhibits the shallowest dark band depth at 0.201 [D8].",
+      "Image 8 shows no septal banding with a W value of 0 [W8]."
+     ],
+     "removed": [
+      "Image 8 has the lowest dark band percentage at 1.0% [B8]. -> image 8 does not have the lowest banded_pct"
+     ],
+     "request": {
+      "tool": "compare",
+      "images": [
+       7,
+       8
+      ]
+     },
+     "note": ""
+    },
+    {
+     "agent": "physics",
+     "image": 10,
+     "confidence": 0.95,
+     "reasons": [],
+     "removed": [
+      "Image 10 has the highest N and Q values among candidates, indicating the greatest distance from dark bands [10]. -> cites no fact",
+      "The N and Q values for images 8, 9, and 10 are consistently high, showing a stable region away from band artifacts [8, 9, 10]. -> cites no fact",
+      "Image 10 maintains a high muscle signal relative to the brightest image, supporting its quality [10]. -> cites no fact"
+     ],
+     "request": {
+      "tool": "compare",
+      "images": [
+       9,
+       10
+      ]
+     },
+     "note": ""
+    },
+    {
+     "agent": "prior",
+     "image": 9,
+     "confidence": 0.245,
+     "reasons": [
+      "The learned ranker scores image 9 highest of the candidates."
+     ],
+     "removed": [],
+     "request": null,
+     "note": ""
+    }
+   ],
+   "m1": 9,
+   "critic": {
+    "holds_up": true,
+    "better_image": null,
+    "reasons": [
+     "Image 9 has the highest signal homogeneity among the candidates with H9=0.847 [H9].",
+     "Image 9 has a lower dark band percentage than image 8 with B9=0.9 versus B8=1.0 [B9, B8]."
+    ],
+    "removed": []
+   },
+   "round1": [
+    {
+     "agent": "uniformity",
+     "image": 9,
+     "confidence": 0.98,
+     "reasons": [
+      "Image 9 has the highest heart muscle signal homogeneity with H9=0.847 [H9].",
+      "Image 9 has a lower dark band percentage than image 8 with B9=0.9 versus B8=1.0 [B9, B8]."
+     ],
+     "removed": [
+      "Image 9 has the lowest signal variation inside the least even segment with S9=0.207 [S9]. -> image 9 does not have the lowest segment_cov"
+     ],
+     "request": null,
+     "note": ""
+    },
+    {
+     "agent": "banding",
+     "image": 8,
+     "confidence": 0.98,
+     "reasons": [
+      "Image 8 has the lowest dark band depth at 0.201 [D8]. Image 8 has a lower dark band percentage than image 9 with B8=1 versus B9=0.9 [B8, B9]. Image 8 shows no septal banding with a W value of 0 [W8]."
+     ],
+     "removed": [],
+     "request": null,
+     "note": ""
+    },
+    {
+     "agent": "physics",
+     "image": 9,
+     "confidence": 0.9,
+     "reasons": [
+      "Image 9 has a lower percentage of heart muscle inside a dark band than image 10 with B9=0.9 versus B10=1.6 [B9, B10]. Image 9 exhibits higher signal homogeneity over the heart muscle than image 10 with H9=0.847 versus H10=0.819 [H9, H10]. Image 9 shows a lower dark band depth metric than image 10 with D9=0.208 versus D10=0.265 [D9, D10]."
+     ],
+     "removed": [],
+     "request": null,
+     "note": ""
+    },
+    {
+     "agent": "prior",
+     "image": 9,
+     "confidence": 0.245,
+     "reasons": [
+      "The learned ranker scores image 9 highest of the candidates."
+     ],
+     "removed": [],
+     "request": null,
+     "note": ""
+    }
+   ],
+   "m2": 9,
+   "moderator": {
+    "image": 9,
+    "confidence": "high",
+    "reasons": [
+     "Image 9 has the highest signal homogeneity with H9=0.847 [H9].",
+     "Image 9 has a lower dark band percentage than image 8 with B9=0.9 versus B8=1.0 [B9, B8].",
+     "Image 9 has a lower dark band depth than image 10 with D9=0.208 versus D10=0.265 [D9, D10]."
+    ],
+    "removed": [],
+    "note": ""
+   },
+   "m4": 9,
+   "refer": false
+  },
+  "P16": {
+   "stage": "screen",
+   "screen": "clear",
+   "m1": 10,
+   "m2": 10,
+   "m4": 10,
+   "refer": false
+  },
+  "P17": {
+   "stage": "moderator",
+   "screen": null,
+   "tools": {
+    "uniformity": 8,
+    "banding": 6,
+    "physics": 6,
+    "prior": 8
+   },
+   "round0": [
+    {
+     "agent": "uniformity",
+     "image": 8,
+     "confidence": 0.98,
+     "reasons": [
+      "Image 8 has the highest heart muscle signal homogeneity at H8=0.858 [H8].",
+      "Image 8 has the lowest signal variation inside the least even segment at S8=0.145 [S8].",
+      "Image 8 outperforms image 6 in both homogeneity (H8=0.858 vs H6=0.831) and segment variation (S8=0.145 vs S6=0.189) [H8, H6, S8, S6]."
+     ],
+     "removed": [],
+     "request": null,
+     "note": ""
+    },
+    {
+     "agent": "banding",
+     "image": 6,
+     "confidence": 0.95,
+     "reasons": [
+      "Image 6 has the lowest banding percentage at 0, indicating no dark banding over the heart muscle [B6]."
+     ],
+     "removed": [
+      "Image 6 also has the lowest depth metric at 0.196, showing the shallowest dark banding [D6]. -> image 6 does not have the lowest band_depth",
+      "Image 8 has a slightly higher banding percentage at 0.6 and a similar depth of 0.194, making image 6 the cleaner choice [B8, D8]. -> names image 6 without citing a fact about it"
+     ],
+     "request": {
+      "tool": "compare",
+      "images": [
+       6,
+       8
+      ]
+     },
+     "note": ""
+    },
+    {
+     "agent": "physics",
+     "image": 6,
+     "confidence": 0.95,
+     "reasons": [],
+     "removed": [
+      "Image 6 has the highest N value of 50, indicating the maximum distance from dark bands [6]. -> cites no fact",
+      "The pattern of N values increases from 25 to 50 between images 5 and 6, then decreases to 25 at image 8, confirming a consistent peak at image 6 [5, 6, 8]. -> cites no fact",
+      "Image 6 maintains a high muscle signal relative to the brightest image with an I value of 0.9 [6]. -> cites no fact"
+     ],
+     "request": {
+      "tool": "detail",
+      "images": [
+       6
+      ]
+     },
+     "note": ""
+    },
+    {
+     "agent": "prior",
+     "image": 8,
+     "confidence": 0.3,
+     "reasons": [
+      "The learned ranker scores image 8 highest of the candidates."
+     ],
+     "removed": [],
+     "request": null,
+     "note": ""
+    }
+   ],
+   "m1": 8,
+   "critic": {
+    "holds_up": true,
+    "better_image": null,
+    "reasons": [
+     "Image 8 exhibits the highest signal homogeneity with H8=0.858, surpassing the next best candidate image 6 which has H6=0.831 [H8, H6].",
+     "Image 8 also demonstrates the lowest signal variation in the least even segment with S8=0.145, which is lower than image 6's S6=0.189 [S8, S6]."
+    ],
+    "removed": []
+   },
+   "round1": [
+    {
+     "agent": "uniformity",
+     "image": 8,
+     "confidence": 0.98,
+     "reasons": [
+      "Image 8 has the highest heart muscle signal homogeneity at H8=0.858 [H8].",
+      "Image 8 has the lowest signal variation inside the least even segment at S8=0.145 [S8].",
+      "Image 8 outperforms image 6 in both homogeneity (H8=0.858 vs H6=0.831) and segment variation (S8=0.145 vs S6=0.189) [H8, H6, S8, S6]."
+     ],
+     "removed": [],
+     "request": null,
+     "note": ""
+    },
+    {
+     "agent": "banding",
+     "image": 6,
+     "confidence": 0.95,
+     "reasons": [
+      "Image 6 has zero percent of the heart muscle inside a dark band, which is lower than image 8's 0.6 percent [B6, B8].",
+      "Image 6 is located 50 Hz from the dark bands, which is higher than image 8's 25 Hz distance [N6, N8].",
+      "Image 6 has a mean muscle signal relative to the brightest image of 0.9, which is higher than image 8's 0.86 [I6, I8]."
+     ],
+     "removed": [],
+     "request": null,
+     "note": ""
+    },
+    {
+     "agent": "physics",
+     "image": 6,
+     "confidence": 0.95,
+     "reasons": [
+      "Image 6 has a distance of 50 Hz from the dark bands, which is the maximum distance among all candidate images [N6, N5, N7, N8, N9, N10, N11].",
+      "Image 6 has zero percent of the heart muscle inside a dark band, indicating the cleanest muscle [B6]."
+     ],
+     "removed": [
+      "The pattern of distances is consistent with a 357 Hz repetition, as image 6 is centered between the zero-distance bands at image 3 and image 12 [N3, N6, N12]. -> number 357 is not in the cited facts"
+     ],
+     "request": null,
+     "note": ""
+    },
+    {
+     "agent": "prior",
+     "image": 8,
+     "confidence": 0.3,
+     "reasons": [
+      "The learned ranker scores image 8 highest of the candidates."
+     ],
+     "removed": [],
+     "request": null,
+     "note": ""
+    }
+   ],
+   "m2": 8,
+   "moderator": {
+    "image": 6,
+    "confidence": "medium",
+    "reasons": [
+     "Image 6 has zero percent of the heart muscle inside a dark band, which is lower than image 8's 0.6 percent [B6, B8].",
+     "Image 6 is located 50 Hz from the dark bands, which is higher than image 8's 25 Hz distance [N6, N8]."
+    ],
+    "removed": [],
+    "note": ""
+   },
+   "m4": 6,
+   "refer": false
+  },
+  "P18": {
+   "stage": "moderator",
+   "screen": null,
+   "tools": {
+    "uniformity": 9,
+    "banding": 6,
+    "physics": 9,
+    "prior": 9
+   },
+   "round0": [
+    {
+     "agent": "uniformity",
+     "image": 9,
+     "confidence": 0.95,
+     "reasons": [
+      "Image 9 has the highest signal homogeneity over the heart muscle with H9=0.668 [H9].",
+      "Image 9 has the lowest signal variation inside the least even segment with S9=0.366 [S9].",
+      "Image 6 has lower homogeneity H6=0.519 and higher variation S6=0.548 compared to image 9 [H6, S6, H9, S9]."
+     ],
+     "removed": [],
+     "request": null,
+     "note": ""
+    },
+    {
+     "agent": "banding",
+     "image": 6,
+     "confidence": 0.95,
+     "reasons": [
+      "Image 6 has the lowest percent of heart muscle inside a dark band at 6.6% [B6].",
+      "Image 6 shows the shallowest dark banding with a D value of 0.441 [D6]."
+     ],
+     "removed": [
+      "Image 9 has a slightly higher banding percentage of 6.9% and a deeper band depth of 0.454 compared to image 6 [B9, D9]. -> names image 6 without citing a fact about it"
+     ],
+     "request": {
+      "tool": "compare",
+      "images": [
+       6,
+       9
+      ]
+     },
+     "note": ""
+    },
+    {
+     "agent": "physics",
+     "image": null,
+     "confidence": 0.95,
+     "reasons": [
+      "Image 7 has a muscle signal of 0.87, which is higher than image 6's 0.62 [I7, I6].",
+      "Image 7 maintains a distance of 25 Hz from dark bands, matching image 6's 25 Hz [N7, N6]."
+     ],
+     "removed": [
+      "The pattern of non-zero distances in images 4 through 10 is consistent with image 7 being in a clean region [N4, N7, N10]. -> number 10 is not in the cited facts"
+     ],
+     "request": {
+      "tool": "compare",
+      "images": [
+       6,
+       7
+      ]
+     },
+     "note": "image 7 is not a candidate"
+    },
+    {
+     "agent": "prior",
+     "image": 9,
+     "confidence": 0.329,
+     "reasons": [
+      "The learned ranker scores image 9 highest of the candidates."
+     ],
+     "removed": [],
+     "request": null,
+     "note": ""
+    }
+   ],
+   "m1": 9,
+   "critic": {
+    "holds_up": true,
+    "better_image": null,
+    "reasons": [
+     "Image 9 exhibits higher signal homogeneity (H9=0.668) and lower signal variation (S9=0.366) than image 6 (H6=0.519, S6=0.548) [H9, S9, H6, S6].",
+     "Image 9 has a lower dark band percentage (B9=6.9) and shallower dark band depth (D9=0.454) compared to image 6 (B6=6.6, D6=0.441) [B9, D9, B6, D6]."
+    ],
+    "removed": []
+   },
+   "round1": [
+    {
+     "agent": "uniformity",
+     "image": 9,
+     "confidence": 0.98,
+     "reasons": [
+      "Image 9 has the highest signal homogeneity over the heart muscle with H9=0.668 [H9].",
+      "Image 9 has the lowest signal variation inside the least even segment with S9=0.366 [S9].",
+      "Image 6 has lower homogeneity H6=0.519 and higher variation S6=0.548 compared to image 9 [H6, S6, H9, S9]."
+     ],
+     "removed": [],
+     "request": null,
+     "note": ""
+    },
+    {
+     "agent": "banding",
+     "image": 6,
+     "confidence": 0.9,
+     "reasons": [
+      "Image 6 has the lowest percent of heart muscle inside a dark band at 6.6% [B6].",
+      "Image 6 shows the shallowest dark banding with a D value of 0.441 [D6].",
+      "Image 6 has a higher septal banding context value of 9 compared to image 9's 2 [W6, W9]."
+     ],
+     "removed": [],
+     "request": null,
+     "note": ""
+    },
+    {
+     "agent": "physics",
+     "image": 9,
+     "confidence": 0.9,
+     "reasons": [],
+     "removed": [
+      "Image 9 has a distance of 25 Hz from the dark bands, which is the maximum possible distance given the 345 Hz repetition period [N9]. Image 6 also has a distance of 25 Hz from the dark bands, matching the distance of image 9 [N6, N9]. Image 9 maintains a mean muscle signal of 0.62, which is consistent with the signal level of image 6 [I9, I6]. -> number 345 is not in the cited facts"
+     ],
+     "request": null,
+     "note": ""
+    },
+    {
+     "agent": "prior",
+     "image": 9,
+     "confidence": 0.329,
+     "reasons": [
+      "The learned ranker scores image 9 highest of the candidates."
+     ],
+     "removed": [],
+     "request": null,
+     "note": ""
+    }
+   ],
+   "m2": 9,
+   "moderator": {
+    "image": 9,
+    "confidence": "medium",
+    "reasons": [
+     "Image 9 has higher signal homogeneity H9=0.668 and lower signal variation S9=0.366 than image 6 with H6=0.519 and S6=0.548 [H9, S9, H6, S6].",
+     "Image 6 has a lower percent of heart muscle inside a dark band B6=6.6 compared to image 9 with B9=6.9 [B6, B9].",
+     "Image 6 has a shallower dark band depth D6=0.441 compared to image 9 with D9=0.454 [D6, D9]."
+    ],
+    "removed": [],
+    "note": ""
+   },
+   "m4": 9,
+   "refer": false
+  },
+  "P19": {
+   "stage": "moderator",
+   "screen": null,
+   "tools": {
+    "uniformity": 7,
+    "banding": 8,
+    "physics": 7,
+    "prior": 9
+   },
+   "round0": [
+    {
+     "agent": "uniformity",
+     "image": 7,
+     "confidence": 0.98,
+     "reasons": [
+      "Image 7 has the highest heart muscle signal homogeneity at 0.781 [H7].",
+      "Image 7 has the lowest signal variation inside the least even segment at 0.271 [S7].",
+      "Image 7 outperforms image 8 in both homogeneity and segment variation [H7, H8, S7, S8]."
+     ],
+     "removed": [],
+     "request": null,
+     "note": ""
+    },
+    {
+     "agent": "banding",
+     "image": 8,
+     "confidence": 0.98,
+     "reasons": [
+      "Image 8 has the lowest banding percentage at 0.1% [B8].",
+      "Image 8 shows the shallowest dark band depth at 0.265 [D8].",
+      "Image 8 has zero septal involvement with a W value of 0 [W8]."
+     ],
+     "removed": [],
+     "request": null,
+     "note": ""
+    },
+    {
+     "agent": "physics",
+     "image": 7,
+     "confidence": 0.95,
+     "reasons": [],
+     "removed": [
+      "Image 7 has the highest N and Q values among the candidates, indicating the greatest distance from dark bands [7]. -> cites no fact",
+      "The N and Q values for images 6, 7, and 8 form a symmetric peak centered at image 7, consistent with the band repetition pattern [6, 7, 8]. -> cites no fact",
+      "Image 7 maintains a high muscle signal relative to the brightest image, supporting its selection for clean visualization [7]. -> cites no fact"
+     ],
+     "request": {
+      "tool": "compare",
+      "images": [
+       6,
+       7,
+       8
+      ]
+     },
+     "note": ""
+    },
+    {
+     "agent": "prior",
+     "image": 9,
+     "confidence": 0.318,
+     "reasons": [
+      "The learned ranker scores image 9 highest of the candidates."
+     ],
+     "removed": [],
+     "request": null,
+     "note": ""
+    }
+   ],
+   "m1": 8,
+   "critic": {
+    "holds_up": true,
+    "better_image": null,
+    "reasons": [
+     "Image 8 exhibits the lowest percentage of heart muscle inside a dark band at 0.1% [B8].",
+     "Image 8 demonstrates the shallowest depth of the darkest 5% of the muscle relative to the average at 0.265 [D8]."
+    ],
+    "removed": []
+   },
+   "round1": [
+    {
+     "agent": "uniformity",
+     "image": 7,
+     "confidence": 0.95,
+     "reasons": [
+      "Image 7 has the highest heart muscle signal homogeneity at 0.781 [H7].",
+      "Image 7 has the lowest signal variation inside the least even segment at 0.271 [S7].",
+      "Image 7 outperforms image 8 in both homogeneity and segment variation [H7, H8, S7, S8]."
+     ],
+     "removed": [],
+     "request": null,
+     "note": ""
+    },
+    {
+     "agent": "banding",
+     "image": 8,
+     "confidence": 0.99,
+     "reasons": [
+      "Image 8 has the lowest percentage of heart muscle inside a dark band at 0.1% [B8].",
+      "Image 8 shows the shallowest dark band depth at 0.265 [D8].",
+      "Image 8 has zero septal involvement with a W value of 0 [W8]."
+     ],
+     "removed": [],
+     "request": null,
+     "note": ""
+    },
+    {
+     "agent": "physics",
+     "image": 7,
+     "confidence": 0.95,
+     "reasons": [
+      "Image 7 has the highest distance from dark bands at 50 Hz [N7].",
+      "Image 7 has a higher distance from dark bands than image 8 [N7, N8].",
+      "Image 7 has a higher distance from dark bands than image 9 [N7, N9]."
+     ],
+     "removed": [],
+     "request": null,
+     "note": ""
+    },
+    {
+     "agent": "prior",
+     "image": 9,
+     "confidence": 0.318,
+     "reasons": [
+      "The learned ranker scores image 9 highest of the candidates."
+     ],
+     "removed": [],
+     "request": null,
+     "note": ""
+    }
+   ],
+   "m2": 8,
+   "moderator": {
+    "image": 8,
+    "confidence": "high",
+    "reasons": [
+     "Image 8 has the lowest percentage of heart muscle inside a dark band at 0.1% [B8].",
+     "Image 8 demonstrates the shallowest depth of the darkest 5% of the muscle relative to the average at 0.265 [D8].",
+     "Image 8 has a higher signal homogeneity than image 9 [H8, H9]."
+    ],
+    "removed": [],
+    "note": ""
+   },
+   "m4": 8,
+   "refer": false
+  },
+  "P22": {
+   "stage": "screen",
+   "screen": "clear",
+   "m1": 7,
+   "m2": 7,
+   "m4": 7,
+   "refer": false
+  },
+  "P23": {
+   "stage": "round0",
+   "screen": null,
+   "tools": {
+    "uniformity": 7,
+    "banding": 8,
+    "physics": 8,
+    "prior": 9
+   },
+   "round0": [
+    {
+     "agent": "uniformity",
+     "image": 8,
+     "confidence": 0.95,
+     "reasons": [
+      "Image 8 has the lowest signal variation inside the least even segment at 0.359 [S8].",
+      "Image 8 exhibits high signal homogeneity over the heart muscle with a value of 0.68 [H8].",
+      "Image 7 has slightly higher homogeneity at 0.693 but higher segment variation at 0.389 compared to image 8 [H7, S7, S8]."
+     ],
+     "removed": [],
+     "request": {
+      "tool": "compare",
+      "images": [
+       7,
+       8
+      ]
+     },
+     "note": ""
+    },
+    {
+     "agent": "banding",
+     "image": 8,
+     "confidence": 0.95,
+     "reasons": [
+      "Image 8 has the lowest banding percentage at 1.5% [B8].",
+      "Image 8 has zero septal involvement, which is superior to image 7's 10% [W8, W7].",
+      "Image 8's dark band depth of 0.312 is comparable to image 7's 0.273 while having less total banding [D8, D7]."
+     ],
+     "removed": [],
+     "request": {
+      "tool": "compare",
+      "images": [
+       7,
+       8
+      ]
+     },
+     "note": ""
+    },
+    {
+     "agent": "physics",
+     "image": 8,
+     "confidence": 0.95,
+     "reasons": [],
+     "removed": [
+      "Image 8 has the highest N and Q values among candidates, indicating the greatest distance from dark bands [8]. -> cites no fact",
+      "The pattern of N values peaks at image 8 and drops at image 9, consistent with the 345 Hz band repetition [8, 9]. -> cites no fact",
+      "Image 8 maintains a high muscle signal relative to the brightest image, supporting clean visualization [8]. -> cites no fact"
+     ],
+     "request": {
+      "tool": "compare",
+      "images": [
+       8,
+       9
+      ]
+     },
+     "note": ""
+    },
+    {
+     "agent": "prior",
+     "image": 9,
+     "confidence": 0.309,
+     "reasons": [
+      "The learned ranker scores image 9 highest of the candidates."
+     ],
+     "removed": [],
+     "request": null,
+     "note": ""
+    }
+   ],
+   "m1": 8,
+   "m2": 8,
+   "m4": 8,
+   "refer": false
+  },
+  "P24": {
+   "stage": "screen",
+   "screen": "clear",
+   "m1": 9,
+   "m2": 9,
+   "m4": 9,
+   "refer": false
+  }
+ }
+}

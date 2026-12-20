@@ -1,7 +1,7 @@
 # Experiment 19, version 2: findings so far (20 December 2026)
 
-The arms without an LLM are complete. The pairwise agent (P2) waits for API quota. Tables are in `RESULTS_V2.md` and
-`ROBUSTNESS_V2.md`.
+The arms without an LLM are complete. The pairwise agent (P2) has finished 20 of 25 cases; P19, P20, P21, P23 and P25 wait for
+API quota. Tables are in `RESULTS_V2.md` and `ROBUSTNESS_V2.md`.
 
 1. **The equal-weight ranking over six measurements (R2) is the best result so far:** 12 exact, 23 of 25 within one image,
    18 Hz, without any LLM call. The current product has 12, 21 and 20 Hz. 23 is the most the 8% banding limit allows.
@@ -13,11 +13,12 @@ The arms without an LLM are complete. The pairwise agent (P2) waits for API quot
    expectation for new patients is closer to 21 than to 23.
 4. **The new measurements seem to carry useful information.** The three old ones alone give 19 with this ranking, the three
    new ones alone 22, all six 23.
-5. **First replies of the pairwise agent:** P02 agrees with R2 and the expert. On P05 it moved from the expert's image 4 to
-   image 6, so P2 cannot do better than R2 within one image.
+5. **The pairwise agent (P2) makes the ranking worse.** On the 20 finished cases it is within one image on 15; R2 is on 18 and
+   the product on 17. It turned a right choice of R2 into a miss on P05, P15 and P17. Even if the five waiting cases all succeed,
+   P2 reaches 20 of 25, below the product, so the planned primary comparison cannot come out in its favour.
 
 ## What to do with this
 
 - Do not put R2 in the product yet. Freeze it as it is and test it once on new patients.
-- Finish P2, about 31 requests, to report the planned primary comparison.
+- Finish P2, 15 requests, to report the planned primary comparison.
 - Ask the doctor about P05 and P23, where R2 and the product differ, and about the 8% limit on P07 and P14.

@@ -84,13 +84,241 @@
   "image": 9,
   "screen": "clear"
  },
+ "P10": {
+  "image": 9,
+  "screen": null,
+  "top": [
+   9,
+   8,
+   7
+  ],
+  "duels": [
+   {
+    "pair": [
+     7,
+     8
+    ],
+    "winner": 8,
+    "valid": true,
+    "reason": "Image 8 demonstrates superior signal evenness, significantly less dark muscle area, and a shallower darkest region, indicating a cleaner acquisition despite a slightly larger single dark patch."
+   },
+   {
+    "pair": [
+     7,
+     9
+    ],
+    "winner": 9,
+    "valid": true,
+    "reason": "Image 9 is superior because it exhibits significantly less dark signal (4.1% vs 7.8%), shallower dark regions, and a smaller largest connected dark area, indicating a cleaner heart muscle despite a negligible difference in overall evenness."
+   },
+   {
+    "pair": [
+     8,
+     9
+    ],
+    "winner": 9,
+    "valid": true,
+    "reason": "Image 9 is superior because it has a significantly smaller largest connected dark region (1.9% vs 4.8%) and lower dark band depth, indicating a cleaner heart muscle despite slightly lower overall evenness."
+   }
+  ]
+ },
+ "P11": {
+  "image": 7,
+  "screen": null,
+  "top": [
+   7,
+   6,
+   8
+  ],
+  "duels": [
+   {
+    "pair": [
+     6,
+     7
+    ],
+    "winner": 7,
+    "valid": true,
+    "reason": "Image 7 is superior because it has zero dark regions and a higher signal evenness, whereas Image 6 contains a significant dark band (3.8% dark area) that degrades image quality."
+   },
+   {
+    "pair": [
+     6,
+     8
+    ],
+    "winner": 6,
+    "valid": true,
+    "reason": "Image 6 is superior because it exhibits significantly less dark banding (lower percent dark, shallower depth, and smaller connected regions) and higher local signal evenness, which are critical for visualizing heart muscle, whereas Image 8's advantage in distance from the fitted band is outweighed by its visibly worse artifact metrics."
+   },
+   {
+    "pair": [
+     7,
+     8
+    ],
+    "winner": 7,
+    "valid": true,
+    "reason": "Image 7 is superior because it has zero dark regions and higher signal evenness, whereas Image 8 contains a significant dark band (4.5% of muscle) that obscures the heart tissue."
+   }
+  ]
+ },
  "P12": {
   "image": 7,
   "screen": "clear"
  },
+ "P13": {
+  "image": 11,
+  "screen": null,
+  "top": [
+   11,
+   10
+  ],
+  "duels": [
+   {
+    "pair": [
+     10,
+     11
+    ],
+    "winner": 11,
+    "valid": true,
+    "reason": "Image 11 demonstrates significantly less dark banding (1.3% vs 5.3%) and a much smaller largest connected dark region (0.5% vs 4.9%), indicating a cleaner signal over the heart muscle."
+   }
+  ]
+ },
+ "P14": {
+  "image": 5,
+  "screen": null,
+  "top": [
+   5,
+   4,
+   3
+  ],
+  "duels": [
+   {
+    "pair": [
+     3,
+     4
+    ],
+    "winner": 4,
+    "valid": true,
+    "reason": "Image 4 is superior because it exhibits significantly less dark signal (0.9% vs 3.1%) and higher overall evenness, which are critical for visualizing heart muscle, whereas the slightly better distance from the dark band in Image 3 does not compensate for its larger and deeper dark regions."
+   },
+   {
+    "pair": [
+     3,
+     5
+    ],
+    "winner": 5,
+    "valid": true,
+    "reason": "Image 5 is superior because it has zero dark regions and significantly higher signal evenness, whereas Image 3 contains a solid dark region that compromises image quality."
+   },
+   {
+    "pair": [
+     4,
+     5
+    ],
+    "winner": 5,
+    "valid": true,
+    "reason": "Image 5 is superior because it has zero percent dark muscle and no large connected dark regions, whereas Image 4 is 90% dark, which is a critical failure for a frequency scout."
+   }
+  ]
+ },
+ "P15": {
+  "image": 7,
+  "screen": null,
+  "top": [
+   9,
+   8,
+   7
+  ],
+  "duels": [
+   {
+    "pair": [
+     7,
+     8
+    ],
+    "winner": 7,
+    "valid": true,
+    "reason": "Image 7 is superior because it has a significantly smaller largest connected dark region (60% vs 100%) and less total dark muscle (70% vs 100%), indicating a cleaner image despite Image 8's slightly better evenness score."
+   },
+   {
+    "pair": [
+     7,
+     9
+    ],
+    "winner": 7,
+    "valid": true,
+    "reason": "Image 7 is preferred because it has a significantly smaller percentage of dark muscle (0.7 vs 0.9) and a smaller largest connected dark region (0.6 vs 0.7), which are critical indicators of a clean scout image, outweighing the minor differences in evenness and distance to the dark band."
+   },
+   {
+    "pair": [
+     8,
+     9
+    ],
+    "winner": 9,
+    "valid": true,
+    "reason": "Image 9 is superior because it significantly reduces the extent of the dark band (70% vs 100% of muscle) and improves overall signal evenness, whereas the minor advantage in Image 8's darkest pixel depth is negligible compared to the large solid dark region in Image 8."
+   }
+  ]
+ },
  "P16": {
   "image": 10,
   "screen": "clear"
+ },
+ "P17": {
+  "image": 6,
+  "screen": null,
+  "top": [
+   8,
+   6,
+   11
+  ],
+  "duels": [
+   {
+    "pair": [
+     6,
+     8
+    ],
+    "winner": 6,
+    "valid": true,
+    "reason": "Image 6 is superior because it has zero dark regions and is further from the fitted dark band, whereas Image 8 contains visible dark artifacts despite slightly better evenness."
+   },
+   {
+    "pair": [
+     6,
+     11
+    ],
+    "winner": 6,
+    "valid": true,
+    "reason": "Image 6 demonstrates superior signal uniformity and completely lacks the dark bands and signal dropouts present in Image 11, which are critical artifacts to avoid in cardiac imaging."
+   },
+   {
+    "pair": [
+     8,
+     11
+    ],
+    "winner": 8,
+    "valid": true,
+    "reason": "Image 8 demonstrates significantly superior signal quality with much lower dark band artifacts (0.6% vs 3.4% dark muscle) and higher signal evenness, which are critical for visualizing heart muscle, outweighing the distance to the fitted band."
+   }
+  ]
+ },
+ "P18": {
+  "image": 9,
+  "screen": null,
+  "top": [
+   9,
+   6
+  ],
+  "duels": [
+   {
+    "pair": [
+     6,
+     9
+    ],
+    "winner": 9,
+    "valid": true,
+    "reason": "Image 9 is superior because it has a significantly smaller largest connected dark region (3.9% vs 5.7%) and higher signal evenness, which are critical for visualizing heart muscle, whereas the minor differences in total dark percentage and depth are less impactful."
+   }
+  ]
  },
  "P22": {
   "image": 7,

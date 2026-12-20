@@ -17,6 +17,11 @@ API quota. Tables are in `RESULTS_V2.md` and `ROBUSTNESS_V2.md`.
    the product on 17. It turned a right choice of R2 into a miss on P05, P15 and P17. Even if the five waiting cases all succeed,
    P2 reaches 20 of 25, below the product, so the planned primary comparison cannot come out in its favour.
 
+6. **Why P2 fails on P15 and P17: it overrates tiny differences.** On P15 it read 0.7 and 1 percent dark muscle as "70% vs
+   100%" and chose image 7. On P17 it preferred 0% over 0.6%. Both are far below the 8% limit. The prompt told it to ignore tiny
+   differences, but did not say how large a meaningful difference is, and the values carried no % sign, which is partly our fault.
+   A version 3 would state the unit and let the code call small differences equal, with the threshold set by the doctor.
+
 ## What to do with this
 
 - Do not put R2 in the product yet. Freeze it as it is and test it once on new patients.

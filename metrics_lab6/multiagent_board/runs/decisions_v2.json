@@ -1,0 +1,103 @@
+{
+ "P01": {
+  "image": 6,
+  "screen": "clear"
+ },
+ "P02": {
+  "image": 7,
+  "screen": null,
+  "top": [
+   7,
+   4,
+   3
+  ],
+  "duels": [
+   {
+    "pair": [
+     3,
+     4
+    ],
+    "winner": 4,
+    "valid": true,
+    "reason": "Image 4 demonstrates significantly less dark banding and higher signal evenness in the heart muscle, which are critical for diagnostic quality, outweighing the minor advantage of Image 3 in local evenness."
+   },
+   {
+    "pair": [
+     3,
+     7
+    ],
+    "winner": 7,
+    "valid": true,
+    "reason": "Image 7 demonstrates significantly less dark banding and higher signal evenness, which are critical for a clean scout, outweighing the minor advantage of Image 3 in local evenness."
+   },
+   {
+    "pair": [
+     4,
+     7
+    ],
+    "winner": 7,
+    "valid": true,
+    "reason": "Image 7 is superior because it has a smaller largest connected dark region and better averaged evenness, indicating a cleaner signal despite a slightly lower raw evenness score."
+   }
+  ]
+ },
+ "P03": {
+  "image": 6,
+  "screen": "clear"
+ },
+ "P04": {
+  "image": 6,
+  "screen": "clear"
+ },
+ "P05": {
+  "image": 6,
+  "screen": null,
+  "top": [
+   4,
+   6
+  ],
+  "duels": [
+   {
+    "pair": [
+     4,
+     6
+    ],
+    "winner": 6,
+    "valid": true,
+    "reason": "Image 6 is preferred because it has a significantly smaller largest connected dark region (0.9% vs 2.2%) and lower overall dark muscle percentage, indicating a cleaner image despite being closer to the fitted dark band."
+   }
+  ]
+ },
+ "P06": {
+  "image": 9,
+  "screen": "clear"
+ },
+ "P07": {
+  "image": 4,
+  "screen": "fewer than two candidates"
+ },
+ "P08": {
+  "image": 9,
+  "screen": "clear"
+ },
+ "P09": {
+  "image": 9,
+  "screen": "clear"
+ },
+ "P12": {
+  "image": 7,
+  "screen": "clear"
+ },
+ "P16": {
+  "image": 10,
+  "screen": "clear"
+ },
+ "P22": {
+  "image": 7,
+  "screen": "clear"
+ },
+ "P24": {
+  "image": 9,
+  "screen": "clear"
+ }
+}

@@ -1,7 +1,6 @@
-# Experiment 19, version 2: findings so far (20 December 2026)
+# Experiment 19, version 2: findings (21 December 2026)
 
-The arms without an LLM are complete. The pairwise agent (P2) has finished 20 of 25 cases; P19, P20, P21, P23 and P25 wait for
-API quota. Tables are in `RESULTS_V2.md` and `ROBUSTNESS_V2.md`.
+All arms are complete. The pairwise agent (P2) took 36 requests. Tables are in `RESULTS_V2.md` and `ROBUSTNESS_V2.md`.
 
 1. **The equal-weight ranking over six measurements (R2) is the best result so far:** 12 exact, 23 of 25 within one image,
    18 Hz, without any LLM call. The current product has 12, 21 and 20 Hz. 23 is the most the 8% banding limit allows.
@@ -13,17 +12,18 @@ API quota. Tables are in `RESULTS_V2.md` and `ROBUSTNESS_V2.md`.
    expectation for new patients is closer to 21 than to 23.
 4. **The new measurements seem to carry useful information.** The three old ones alone give 19 with this ranking, the three
    new ones alone 22, all six 23.
-5. **The pairwise agent (P2) makes the ranking worse.** On the 20 finished cases it is within one image on 15; R2 is on 18 and
-   the product on 17. It turned a right choice of R2 into a miss on P05, P15 and P17. Even if the five waiting cases all succeed,
-   P2 reaches 20 of 25, below the product, so the planned primary comparison cannot come out in its favour.
+5. **The pairwise agent (P2) makes the ranking worse.** It is within one image on 20 of 25 cases (9 exact, 25 Hz); the product is
+   on 21 and R2 on 23. The planned primary comparison, P2 against the product, is 1 case gained and 2 lost, exact McNemar
+   p = 1.00. P2 changed R2's choice on P05, P15, P17 and P25 and was never closer to the expert: the first three became misses.
 
 6. **Why P2 fails on P15 and P17: it overrates tiny differences.** On P15 it read 0.7 and 1 percent dark muscle as "70% vs
-   100%" and chose image 7. On P17 it preferred 0% over 0.6%. Both are far below the 8% limit. The prompt told it to ignore tiny
+   100%" and chose image 7. On P17 it preferred 0% over 0.6%. On P25 it read 0.3 and 0.7 percent as "30% vs
+   70%" and left the expert's image. All are far below the 8% limit. The prompt told it to ignore tiny
    differences, but did not say how large a meaningful difference is, and the values carried no % sign, which is partly our fault.
    A version 3 would state the unit and let the code call small differences equal, with the threshold set by the doctor.
 
 ## What to do with this
 
 - Do not put R2 in the product yet. Freeze it as it is and test it once on new patients.
-- Finish P2, 15 requests, to report the planned primary comparison.
+- Drop P2 in this form. A version 3 would need the changes in point 6 and new patients.
 - Ask the doctor about P05 and P23, where R2 and the product differ, and about the 8% limit on P07 and P14.

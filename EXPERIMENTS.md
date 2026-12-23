@@ -61,9 +61,15 @@ DICOM stack (13 slices)
 
 ### Segmentation Labels
 - 0 = Background
-- 1 = RV (yellow in overlays)
-- 2 = Myocardium (green)
-- 3 = LV blood pool (blue)
+- 1 = LV blood pool (yellow in overlays)
+- 2 = LV myocardium (green)
+- 3 = RV blood pool (blue)
+
+**Correction, 23 December 2026.** This list used to name 1 as RV and 3 as LV. In the consensus masks of the 25 series, label 1 is
+fully enclosed by the myocardium in 21, and label 3 in none (in the other 4 the ring has a gap). `freqscout_agent/tools/segment.py`
+still uses the old order for the U-Net masks, so "LV pool" values from that code, such as the blood to muscle contrast and
+`bands_in_lv_pool`, were measured on the RV. Myocardium values are not affected. Later code (Exp 19, Exp 20, the product) uses the
+right order.
 
 ### Key Files
 ```

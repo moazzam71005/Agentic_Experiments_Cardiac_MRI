@@ -74,6 +74,11 @@ class KnowledgeRetriever:
             logger.warning("Knowledge base is empty. Returning empty results.")
             return []
 
+        if self._bm25 is None and self._faiss_index is None:
+            # Every score would be 0 and the same chunks would come back for any query.
+            logger.warning("No BM25 or FAISS index in %s: nothing can be retrieved. Run KnowledgeBaseBuilder.build().", self.index_dir)
+            return []
+
         bm25_scores  = self._bm25_score(query)
         dense_scores = self._dense_score(query)
 

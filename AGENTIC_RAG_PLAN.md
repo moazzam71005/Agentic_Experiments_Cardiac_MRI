@@ -111,7 +111,7 @@ before building this.**
 | Step | Work | Stop if |
 |---|---|---|
 | 1 | Experiment 20, three regions | done, see `metrics_lab6/region_study/FINDINGS.md` |
-| 2 | Exp 22 without an LLM: gatekeeper, fixed few, hill climbing | five images already equal the full sweep with a fixed rule: then the agent has nothing to add there |
+| 2 | Exp 22 without an LLM: gatekeeper, fixed few, hill climbing | done, see `metrics_lab6/stepwise_scout/FINDINGS.md`. Simple rules match the full sweep with about 4 to 5 images, so the agent must be tested in the simulator |
 | 3 | Collect the documents, build and test the retriever | recall at 5 stays under 80% |
 | 4 | Exp 21, arms A0 to A4, on a local model | all cases take the same path |
 | 5 | Exp 22 with the agent, then in the simulator | the agent does not beat the model-based policy |

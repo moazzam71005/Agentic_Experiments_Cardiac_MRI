@@ -1,6 +1,6 @@
 # What the recent agent papers do, and what they leave open
 
-25 December 2026. Numbers 1 to 18 are the papers collected for this project (PDFs not in the repo). W1 to W5 come from a short web
+25 December 2026. Numbers 1 to 18 are the papers collected for this project (PDFs not in the repo). W1 to W6 come from a short web
 search. This is a reading for design, not a systematic review.
 
 **How far each was read.** Abstract and opening: all 18. Full text: 11. Method or limitation passages: 1, 4, 5, 6, 7, 10, 12, 17, 18.
@@ -44,6 +44,7 @@ notice when its own picture of the situation is wrong.
 | W3 | [Agentic scanning tunnelling microscopy](https://arxiv.org/html/2609.27302v2), 2026 | LLM runs a real instrument and meets states it had not modelled | No explicit belief. **It noticed anomalies but often did not find the cause.** No comparison with non-LLM control |
 | W4 | [Agents in Siemens IDEA](https://arxiv.org/html/2611.25726v1), 2026 | Agents with an MRI simulator | They write sequences. Researchers scan. No choice per patient |
 | W5 | [Tang 2013](https://link.springer.com/article/10.1186/1532-429X-15-32) | Automatic offset at 3T | One fixed calculation, no feedback. **Page would not open; must be read** |
+| W6 | [Cheung 2024](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC11416635/) | Scores CMR images for motion and planning, to guide repeat scans during the exam | From the title and search excerpts: a quality score that prompts a repeat, no agent, no prediction before the scan. **Read in full** |
 
 **So we may not claim** "first LLM with Bayesian experiments" (W1, W2) or "first agent on an instrument" (W3).
 

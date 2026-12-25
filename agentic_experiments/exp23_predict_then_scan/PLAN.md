@@ -1,6 +1,6 @@
 # Experiment 23: predict, then scan
 
-Written 25 December 2026 and committed before any check below was run. Background: `../LITERATURE.md`. **Three amendments at the end
+Written 25 December 2026 and committed before any check below was run. Background: `../LITERATURE.md`. **Four amendments at the end
 change parts of the method after the first checks (`GATES.md`); read them with it.**
 
 ## 1. The idea in one paragraph
@@ -226,3 +226,27 @@ normal cases flagged. The threshold for each channel is set without the patient 
 the faults that can be noticed.
 
 **Order of work now:** G3b, image simulator (G4) with G2, retriever (G5), agent loop (G6), ablations, sealed faults.
+
+## Amendment 4 (26 December 2026, supervisor feedback): retrieval in every cycle
+
+The supervisor asked for retrieval as in ADRE. Section 3.6 used it mostly in incidents. It now drives each cycle. Documents: `CORPUS.md`.
+
+| ADRE | Here |
+|---|---|
+| Evidence state and evidence packet | Belief, images so far, locked predictions, open incidents, each with its source |
+| Gap analysis against retrieved guidelines | Before **every** action: fetch the criteria for this situation, list which are met, missing or contradicted |
+| Tool call to fill the gap | `scan`, `shim`, control scan, `inspect`. **New: the tool call changes what data exists** |
+| Consistency check and termination | Prediction against image; `accept` only when each retrieved criterion is met and no incident is open |
+| Second retrieval stage for the report | The final text is checked sentence by sentence against passages and measurements |
+
+**So the contribution over ADRE is clear:** ADRE closes gaps in a finished recording. Here the agent closes them by acquiring, predicts the
+result first, and can find out that its own set-up is wrong.
+
+Arms: A2 and A3 have no retrieval, A4 has it in every cycle, A5 has unrelated passages. New arm **A4i**: retrieval in incidents only, to
+show whether retrieval in every cycle is worth it.
+
+## Compute
+
+Nothing built so far needs a GPU. It is needed for the language model: about 5 LLM arms x 120 cases x 8 steps = 4,800 calls per repeat,
+more with A4i. A hospital-style local model also keeps data in-house and fixes the version. An 8B model needs roughly 8 to 12 GB of GPU
+memory in 4-bit, a 27B to 32B model about 24 GB. Training the agent (as in EchoMERIT) would need more, and is optional.

@@ -1,6 +1,7 @@
 # Experiment 23: predict, then scan
 
-Written 25 December 2026 and committed before any check below was run. Background: `../LITERATURE.md`.
+Written 25 December 2026 and committed before any check below was run. Background: `../LITERATURE.md`. **Three amendments at the end
+change parts of the method after the first checks (`GATES.md`); read them with it.**
 
 ## 1. The idea in one paragraph
 
@@ -201,3 +202,27 @@ running them there would prove nothing.
   Pass, for each fault: AUC of at least 0.80 against the same patients without a fault. The share of normal scans with p < 0.05 must
   be between 1% and 10%.
 - **G2 waits** for the image simulator (G4). It is not claimed as passed.
+
+## Amendment 3 (26 December 2026, after G3 failed on two of four faults)
+
+Results are in `GATES.md`. The core idea stays: predict, scan, compare, find the cause. Three parts change, and sections 3.1, 3.4 and
+3.5 should be read with them.
+
+1. **Belief.** The learned smooth model replaces the formula. The formula may still place the dark band, but not predict brightness.
+2. **Control scans.** The agent may spend a scan to test the set-up and not the patient: repeat an offset already seen, or ask for a
+   far offset where a dark band must appear. Example: "previous image again" is invisible to surprise, but a repeat request after a
+   different offset exposes it. *When is a control worth a scan?* is a real decision under a budget, and fixed pipelines never take
+   it. In our 4 searches and the papers read we did not find an agent for imaging that does this. This becomes the centre of the
+   contribution, with commit-then-scan.
+3. **More ways to be surprised.** Next to wall brightness: outline shift between images, near-identical images, noise level, and the
+   place of the dark band. Each gets its own cut-off, corrected for the number of tests *per case*, from the extreme values seen in
+   normal cases, since the per-case rate was too high.
+
+**New arms.** B4 gets a fixed control scan (always repeats the first offset) and the same extra checks, so the agent cannot win merely
+because it has better tools. A3 is run with and without the right to ask for controls.
+
+**G3b, before any LLM:** with these channels, and one control scan, each of the four faults reaches AUC 0.80, with at most 10% of
+normal cases flagged. The threshold for each channel is set without the patient being tested. If G3b fails, claims are limited to
+the faults that can be noticed.
+
+**Order of work now:** G3b, image simulator (G4) with G2, retriever (G5), agent loop (G6), ablations, sealed faults.

@@ -1,6 +1,6 @@
 # Experiments 21 and 22: from a pipeline to an agent, with retrieved evidence
 
-Status: plan, 23 December 2026. Nothing here has been run. It replaces the debate board as the main direction, because the board
+Status: plan, 23 December 2026. **Continued by `agentic_experiments/exp23_predict_then_scan/PLAN.md`** (25 December), which is now the main direction. It replaces the debate board as the main direction, because the board
 (Exp 19) did not choose better than the product.
 
 ## 1. The criticism, and why it is right

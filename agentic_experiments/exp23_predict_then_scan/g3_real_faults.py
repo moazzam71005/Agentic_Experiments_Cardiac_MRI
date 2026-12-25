@@ -6,8 +6,7 @@ import numpy as np
 from scipy.stats import chi2
 
 from belief import SEG
-from extract import sector_map
-from g1_real_scouts import BOARD, HERE
+from g1_real_scouts import BOARD, HERE, sector_map
 from g1b_real_scouts import curves, load, points, values
 from smooth import fit, predict
 

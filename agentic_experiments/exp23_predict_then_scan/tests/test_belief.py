@@ -76,10 +76,7 @@ def test_smooth_belief_is_calibrated_on_its_own_data():
 
 
 def test_added_faults_deliver_the_wrong_images():
-    try:
-        from g3_real_faults import FAULTS, ORDER, delivered
-    except ModuleNotFoundError:
-        pytest.skip("needs the board code")
+    from g3_real_faults import FAULTS, ORDER, delivered
     assert delivered("none") == list(ORDER) == delivered("patient moved")
     assert delivered("previous image again") == [7, 8, 9, 9, 6, 10]
     assert delivered("50 Hz steps") == [7, 9, 11, 5, 13, 3]

@@ -170,3 +170,21 @@ a local GPU model or a paid budget.
 - **Supervisors:** is commit-then-scan the depth you want? Is there a GPU or an API budget? May we reuse ADRE's retriever?
 - **Dr. Usman:** how long does one scout image take, and one re-shim? What goes wrong most often at the scanner? Would you write the
   sealed faults? What is the true TR?
+
+## Amendment 1 (25 December 2026, after G1 failed, before G1b was run)
+
+G1 failed: the textbook curve was worse than the mean of the three seen images in all 25 patients (error 0.71 against 0.36). The code
+is not the cause; on data made by the model itself the errors are 0.31 and 0.80. In real walls the mean signal hardly changes from
+-150 to +150 Hz, and the darkest point of a wall is typically exp(-0.5) = 60% of its usual level, where the formula predicts a much
+deeper fall. Image 1 is also brighter than the rest.
+
+**G1b: two repairs, and no more.** Both were thought of after seeing this, so a pass is weaker evidence than a pass of G1 would be.
+All free settings are chosen without the patient being tested (leave one patient out).
+
+- **Soft physics.** Only a share `a` of the signal follows the curve, the rest is constant: `log( a·M(f+o)/M(0) + 1 - a )`, with `a`
+  unknown per patient (uniform 0 to 1). Noise chosen from 0.15, 0.20, 0.30.
+- **Learned smooth belief.** No physics. A Gaussian process over offset and wall angle: segment brightness, image brightness, a smooth
+  part that links nearby offsets and nearby walls, and noise. The mean curve comes from the other patients.
+
+Same pass rule as G1, with p < 0.025 for each because there are two tries. If both fail, wall signals cannot be predicted from three
+images, and "commit, then scan" would need another quantity to predict.

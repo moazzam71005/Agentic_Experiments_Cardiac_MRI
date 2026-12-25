@@ -1,0 +1,41 @@
+{
+ "0.15": {
+  "rmse": {
+   "model": 0.705,
+   "mean": 0.356,
+   "nearest": 0.372,
+   "interpolation": 0.366
+  },
+  "best_guess": "mean",
+  "model_better_in": 0,
+  "patients": 25,
+  "p": 5.960464477539063e-08,
+  "inside_95": 0.629
+ },
+ "0.1": {
+  "rmse": {
+   "model": 0.693,
+   "mean": 0.356,
+   "nearest": 0.372,
+   "interpolation": 0.366
+  },
+  "best_guess": "mean",
+  "model_better_in": 0,
+  "patients": 25,
+  "p": 5.960464477539063e-08,
+  "inside_95": 0.504
+ },
+ "0.3": {
+  "rmse": {
+   "model": 0.827,
+   "mean": 0.356,
+   "nearest": 0.372,
+   "interpolation": 0.366
+  },
+  "best_guess": "mean",
+  "model_better_in": 0,
+  "patients": 25,
+  "p": 5.960464477539063e-08,
+  "inside_95": 0.782
+ }
+}

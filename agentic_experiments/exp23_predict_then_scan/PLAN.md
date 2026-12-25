@@ -250,3 +250,12 @@ show whether retrieval in every cycle is worth it.
 Nothing built so far needs a GPU. It is needed for the language model: about 5 LLM arms x 120 cases x 8 steps = 4,800 calls per repeat,
 more with A4i. A hospital-style local model also keeps data in-house and fixes the version. An 8B model needs roughly 8 to 12 GB of GPU
 memory in 4-bit, a 27B to 32B model about 24 GB. Training the agent (as in EchoMERIT) would need more, and is optional.
+
+**Update, 26 December: the GPU available is an RTX 3080 with 10 GB.** So:
+
+- **Main model: about 8B in 4-bit**, one model for all LLM arms, with its version frozen. EchoMERIT also used an 8B planner.
+- Keep each request short, because the context shares the 10 GB: 3 to 4 passages after ranking instead of 8, a compact evidence state,
+  and strict JSON for actions. G5 therefore also reports recall at 3.
+- **Bigger model as a check only:** A4 on a small subset with a hosted model, on simulated cases, to see if the result depends on size.
+- Training is not planned.
+- G6 decides: if the 8B model gives under 95% valid actions, try another model of that size before changing the method.

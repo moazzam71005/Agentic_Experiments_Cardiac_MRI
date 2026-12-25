@@ -188,3 +188,16 @@ All free settings are chosen without the patient being tested (leave one patient
 
 Same pass rule as G1, with p < 0.025 for each because there are two tries. If both fail, wall signals cannot be predicted from three
 images, and "commit, then scan" would need another quantity to predict.
+
+## Amendment 2 (26 December 2026, after G1b and its control, before G3 was run)
+
+The learned belief passed G1b, the soft physics did not. The simple simulator planned for G2 and G3 used the formula that failed, so
+running them there would prove nothing.
+
+- **G3 moves to real scouts with faults added.** Requests in the order 7, 8, 9, 6, 10, 5. For each scan from the second on, the
+  surprise is turned into a p-value given the scans before it; the smallest of a case is its score. The belief is fitted without the
+  patient being tested. Faults: *previous image again* (from scan 4, the image of the request before), *50 Hz steps* (from the start),
+  *frequency jump* of 75 Hz (from scan 4), *patient moved* by 6 pixels, about 8 mm (from scan 4).
+  Pass, for each fault: AUC of at least 0.80 against the same patients without a fault. The share of normal scans with p < 0.05 must
+  be between 1% and 10%.
+- **G2 waits** for the image simulator (G4). It is not claimed as passed.

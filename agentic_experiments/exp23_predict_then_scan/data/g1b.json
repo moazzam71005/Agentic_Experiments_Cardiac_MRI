@@ -1,0 +1,28 @@
+{
+ "rmse": {
+  "soft": 0.371,
+  "smooth": 0.312,
+  "mean": 0.356,
+  "nearest": 0.372,
+  "interpolation": 0.366
+ },
+ "best_guess": "mean",
+ "settings_example": [
+  0.096,
+  0.023,
+  0.288,
+  0.148,
+  23.031,
+  0.729
+ ],
+ "soft": {
+  "better_in": 11,
+  "p": 0.33878785371780396,
+  "inside_95": 0.845
+ },
+ "smooth": {
+  "better_in": 24,
+  "p": 2.562999725341797e-06,
+  "inside_95": 0.932
+ }
+}

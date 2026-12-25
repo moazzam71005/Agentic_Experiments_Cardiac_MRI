@@ -1,0 +1,34 @@
+{
+ "far": {
+  "belief": 0.312,
+  "mean": 0.356,
+  "mean + curve": 0.344,
+  "nearest + curve": 0.361,
+  "inside": 0.932,
+  "surprise_per_value": 1.113,
+  "against mean + curve": {
+   "better_in": 22,
+   "p": 1.5079975128173828e-05
+  },
+  "against nearest + curve": {
+   "better_in": 18,
+   "p": 0.00963503122329712
+  }
+ },
+ "next": {
+  "belief": 0.239,
+  "mean": 0.26,
+  "mean + curve": 0.259,
+  "nearest + curve": 0.26,
+  "inside": 0.946,
+  "surprise_per_value": 0.844,
+  "against mean + curve": {
+   "better_in": 15,
+   "p": 0.15633821487426758
+  },
+  "against nearest + curve": {
+   "better_in": 14,
+   "p": 0.2751842737197876
+  }
+ }
+}
